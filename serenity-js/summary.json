@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-02T14:55:29.125Z",
+  "generated": "2026-12-02T14:58:11.828Z",
   "title": "@serenity-js/serenity-js-playwright-ct-react-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "ed03636931491fbc5ecfc26149f49cbaa1957ea6",
+    "commit": "54fd68217defae6ac22833ce1eeffb8f11f91dc1",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template/actions/runs/46907946867"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template/actions/runs/46908520495"
   },
   "latestRun": {
-    "timestamp": "2026-12-02T14:54:56.951Z",
-    "label": "1871",
+    "timestamp": "2026-12-02T14:57:39.312Z",
+    "label": "1877",
     "totals": {
       "passed": 18,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 31989
+    "duration": 32259
   },
   "runs": 5,
   "delta": {
@@ -48,27 +48,27 @@
     {
       "name": "allows for selected options to be deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:61",
-      "duration": 3568
+      "duration": 3408
     },
     {
       "name": "goes back to showing the placeholder when all the selected options get deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:71",
-      "duration": 3101
-    },
-    {
-      "name": "selects the desired options",
-      "source": "components/Dropdown/Dropdown.spec.ts:40",
-      "duration": 2296
+      "duration": 2855
     },
     {
       "name": "allows for selected options to be deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:61",
-      "duration": 2278
+      "duration": 2263
+    },
+    {
+      "name": "selects the desired options",
+      "source": "components/Dropdown/Dropdown.spec.ts:40",
+      "duration": 2210
     },
     {
       "name": "triggers onChange with selected options",
       "source": "components/Dropdown/Dropdown.spec.ts:49",
-      "duration": 2239
+      "duration": 2159
     }
   ]
 }
