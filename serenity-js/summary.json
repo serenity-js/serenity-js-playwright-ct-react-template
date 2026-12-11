@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-10T05:27:44.824Z",
+  "generated": "2026-12-11T05:04:24.361Z",
   "title": "@serenity-js/serenity-js-playwright-ct-react-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "8d9fb585b54017019ead745ae76a8d2c7c00fe32",
+    "commit": "a4c98c6e8491499d88d8dfa86c10f5891ddd7521",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template/actions/runs/48479486053"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template/actions/runs/48717666061"
   },
   "latestRun": {
-    "timestamp": "2026-12-10T05:27:14.783Z",
-    "label": "1895",
+    "timestamp": "2026-12-11T05:03:42.290Z",
+    "label": "1901",
     "totals": {
       "passed": 18,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 29838
+    "duration": 41777
   },
   "runs": 5,
   "delta": {
@@ -48,27 +48,27 @@
     {
       "name": "allows for selected options to be deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:61",
-      "duration": 3266
+      "duration": 4861
     },
     {
       "name": "goes back to showing the placeholder when all the selected options get deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:71",
-      "duration": 2782
-    },
-    {
-      "name": "allows for selected options to be deselected",
-      "source": "components/Dropdown/Dropdown.spec.ts:61",
-      "duration": 2170
-    },
-    {
-      "name": "selects the desired options",
-      "source": "components/Dropdown/Dropdown.spec.ts:40",
-      "duration": 2126
+      "duration": 4249
     },
     {
       "name": "triggers onChange with selected options",
       "source": "components/Dropdown/Dropdown.spec.ts:49",
-      "duration": 2063
+      "duration": 3133
+    },
+    {
+      "name": "selects the desired options",
+      "source": "components/Dropdown/Dropdown.spec.ts:40",
+      "duration": 3092
+    },
+    {
+      "name": "allows for selected options to be deselected",
+      "source": "components/Dropdown/Dropdown.spec.ts:61",
+      "duration": 2619
     }
   ]
 }
