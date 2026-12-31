@@ -11,9 +11,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "compromised": 0,
       "error": 0
     },
-    "duration": 35782,
-    "startedAt": "2026-12-31T18:36:08.231Z",
-    "finishedAt": "2026-12-31T18:36:44.013Z",
+    "duration": 36300,
+    "startedAt": "2026-12-31T18:36:29.006Z",
+    "finishedAt": "2026-12-31T18:37:05.306Z",
     "testRunner": "Playwright"
   },
   "scenarios": [
@@ -21,8 +21,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "shows the placeholder when no option is selected yet",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 421,
-      "startedAt": "2026-12-31T18:36:08.231Z",
+      "duration": 395,
+      "startedAt": "2026-12-31T18:36:29.006Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 21
@@ -61,10 +61,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does eventually equal \"Select option\"",
           "outcome": "SUCCESS",
-          "duration": 179,
+          "duration": 165,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:08.637Z",
+          "startedAt": "2026-12-31T18:36:29.502Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 27,
@@ -72,7 +72,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-22d82888ad.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-22d82888ad.png",
               "type": "screenshot"
             }
           ]
@@ -165,18 +165,18 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:08.231Z",
-          "duration": 421,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:29.006Z",
+          "duration": 395,
           "activities": [
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does eventually equal \"Select option\"",
               "outcome": "SUCCESS",
-              "duration": 179,
+              "duration": 165,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:08.637Z",
+              "startedAt": "2026-12-31T18:36:29.502Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 27,
@@ -184,7 +184,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-22d82888ad.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-22d82888ad.png",
                   "type": "screenshot"
                 }
               ]
@@ -229,8 +229,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "shows the placeholder when no option is selected yet",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 1583,
-      "startedAt": "2026-12-31T18:36:17.404Z",
+      "duration": 1439,
+      "startedAt": "2026-12-31T18:36:38.174Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 21
@@ -269,10 +269,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does eventually equal \"Select option\"",
           "outcome": "SUCCESS",
-          "duration": 586,
+          "duration": 573,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:18.757Z",
+          "startedAt": "2026-12-31T18:36:39.414Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 27,
@@ -280,7 +280,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-0d7c23d80b.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-0d7c23d80b.png",
               "type": "screenshot"
             }
           ]
@@ -373,18 +373,18 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:17.404Z",
-          "duration": 1583,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:38.174Z",
+          "duration": 1439,
           "activities": [
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does eventually equal \"Select option\"",
               "outcome": "SUCCESS",
-              "duration": 586,
+              "duration": 573,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:18.757Z",
+              "startedAt": "2026-12-31T18:36:39.414Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 27,
@@ -392,7 +392,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-0d7c23d80b.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-0d7c23d80b.png",
                   "type": "screenshot"
                 }
               ]
@@ -437,8 +437,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "shows the placeholder when no option is selected yet",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 696,
-      "startedAt": "2026-12-31T18:36:28.815Z",
+      "duration": 702,
+      "startedAt": "2026-12-31T18:36:49.450Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 21
@@ -477,10 +477,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does eventually equal \"Select option\"",
           "outcome": "SUCCESS",
-          "duration": 183,
+          "duration": 204,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:29.911Z",
+          "startedAt": "2026-12-31T18:36:51.337Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 27,
@@ -488,7 +488,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--e8d90f34c5.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--e8d90f34c5.png",
               "type": "screenshot"
             }
           ]
@@ -581,18 +581,18 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:28.815Z",
-          "duration": 696,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:49.450Z",
+          "duration": 702,
           "activities": [
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does eventually equal \"Select option\"",
               "outcome": "SUCCESS",
-              "duration": 183,
+              "duration": 204,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:29.911Z",
+              "startedAt": "2026-12-31T18:36:51.337Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 27,
@@ -600,7 +600,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--e8d90f34c5.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--e8d90f34c5.png",
                   "type": "screenshot"
                 }
               ]
@@ -645,8 +645,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "shows the available options when the menu is expanded",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 692,
-      "startedAt": "2026-12-31T18:36:08.878Z",
+      "duration": 698,
+      "startedAt": "2026-12-31T18:36:29.725Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 31
@@ -690,15 +690,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess checks whether available options list does not become visible",
               "outcome": "SUCCESS",
-              "duration": 437,
+              "duration": 441,
               "children": [
                 {
                   "name": "Tess clicks on input field",
                   "outcome": "SUCCESS",
-                  "duration": 63,
+                  "duration": 67,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-31T18:36:09.294Z",
+                  "startedAt": "2026-12-31T18:36:30.142Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 36,
@@ -706,7 +706,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
+                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
                       "type": "screenshot"
                     }
                   ]
@@ -717,7 +717,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   "duration": 31,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-31T18:36:09.390Z",
+                  "startedAt": "2026-12-31T18:36:30.242Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -725,14 +725,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
+                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:09.015Z",
+              "startedAt": "2026-12-31T18:36:29.863Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -741,7 +741,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:08.922Z",
+          "startedAt": "2026-12-31T18:36:29.774Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 35,
@@ -749,7 +749,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-ff5af17dcd.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-ff5af17dcd.png",
               "type": "screenshot"
             }
           ]
@@ -760,7 +760,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 31,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:09.483Z",
+          "startedAt": "2026-12-31T18:36:30.346Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 36,
@@ -768,7 +768,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-c5c324039b.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-c5c324039b.png",
               "type": "screenshot"
             }
           ]
@@ -1077,10 +1077,10 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:08.878Z",
-          "duration": 692,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:29.725Z",
+          "duration": 698,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
@@ -1090,15 +1090,15 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess checks whether available options list does not become visible",
                   "outcome": "SUCCESS",
-                  "duration": 437,
+                  "duration": 441,
                   "children": [
                     {
                       "name": "Tess clicks on input field",
                       "outcome": "SUCCESS",
-                      "duration": 63,
+                      "duration": 67,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:09.294Z",
+                      "startedAt": "2026-12-31T18:36:30.142Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 36,
@@ -1106,7 +1106,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
                           "type": "screenshot"
                         }
                       ]
@@ -1117,7 +1117,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 31,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:09.390Z",
+                      "startedAt": "2026-12-31T18:36:30.242Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                         "line": 538,
@@ -1125,14 +1125,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:09.015Z",
+                  "startedAt": "2026-12-31T18:36:29.863Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -1141,7 +1141,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:08.922Z",
+              "startedAt": "2026-12-31T18:36:29.774Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 35,
@@ -1149,7 +1149,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-ff5af17dcd.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-ff5af17dcd.png",
                   "type": "screenshot"
                 }
               ]
@@ -1160,7 +1160,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "duration": 31,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:09.483Z",
+              "startedAt": "2026-12-31T18:36:30.346Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 36,
@@ -1168,7 +1168,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-c5c324039b.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-c5c324039b.png",
                   "type": "screenshot"
                 }
               ]
@@ -1213,8 +1213,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "shows the available options when the menu is expanded",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 850,
-      "startedAt": "2026-12-31T18:36:19.388Z",
+      "duration": 779,
+      "startedAt": "2026-12-31T18:36:40.030Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 31
@@ -1253,20 +1253,20 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 630,
+          "duration": 603,
           "children": [
             {
               "name": "Tess checks whether available options list does not become visible",
               "outcome": "SUCCESS",
-              "duration": 462,
+              "duration": 450,
               "children": [
                 {
                   "name": "Tess clicks on input field",
                   "outcome": "SUCCESS",
-                  "duration": 87,
+                  "duration": 84,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-31T18:36:19.975Z",
+                  "startedAt": "2026-12-31T18:36:40.553Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 36,
@@ -1274,7 +1274,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-ae9a6e0fd6.png",
+                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-ae9a6e0fd6.png",
                       "type": "screenshot"
                     }
                   ]
@@ -1282,10 +1282,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess waits until available options list does become visible",
                   "outcome": "SUCCESS",
-                  "duration": 40,
+                  "duration": 36,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-31T18:36:20.086Z",
+                  "startedAt": "2026-12-31T18:36:40.661Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -1293,14 +1293,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-424e8ac834.png",
+                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-a908fd95a7.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:19.685Z",
+              "startedAt": "2026-12-31T18:36:40.268Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -1309,7 +1309,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:19.517Z",
+          "startedAt": "2026-12-31T18:36:40.115Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 35,
@@ -1317,7 +1317,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-0f8d92154c.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-90855f113a.png",
               "type": "screenshot"
             }
           ]
@@ -1325,10 +1325,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).availableOptions() does eventually equal [ \"First\", \"Second\", \"Third\" ]",
           "outcome": "SUCCESS",
-          "duration": 36,
+          "duration": 35,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:20.168Z",
+          "startedAt": "2026-12-31T18:36:40.740Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 36,
@@ -1336,7 +1336,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-851c5e0889.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-3ffcc1d8f6.png",
               "type": "screenshot"
             }
           ]
@@ -1645,28 +1645,28 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:19.388Z",
-          "duration": 850,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:40.030Z",
+          "duration": 779,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 630,
+              "duration": 603,
               "children": [
                 {
                   "name": "Tess checks whether available options list does not become visible",
                   "outcome": "SUCCESS",
-                  "duration": 462,
+                  "duration": 450,
                   "children": [
                     {
                       "name": "Tess clicks on input field",
                       "outcome": "SUCCESS",
-                      "duration": 87,
+                      "duration": 84,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:19.975Z",
+                      "startedAt": "2026-12-31T18:36:40.553Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 36,
@@ -1674,7 +1674,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-ae9a6e0fd6.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-ae9a6e0fd6.png",
                           "type": "screenshot"
                         }
                       ]
@@ -1682,10 +1682,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess waits until available options list does become visible",
                       "outcome": "SUCCESS",
-                      "duration": 40,
+                      "duration": 36,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:20.086Z",
+                      "startedAt": "2026-12-31T18:36:40.661Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                         "line": 538,
@@ -1693,14 +1693,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-424e8ac834.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-a908fd95a7.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:19.685Z",
+                  "startedAt": "2026-12-31T18:36:40.268Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -1709,7 +1709,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:19.517Z",
+              "startedAt": "2026-12-31T18:36:40.115Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 35,
@@ -1717,7 +1717,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-0f8d92154c.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-90855f113a.png",
                   "type": "screenshot"
                 }
               ]
@@ -1725,10 +1725,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).availableOptions() does eventually equal [ \"First\", \"Second\", \"Third\" ]",
               "outcome": "SUCCESS",
-              "duration": 36,
+              "duration": 35,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:20.168Z",
+              "startedAt": "2026-12-31T18:36:40.740Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 36,
@@ -1736,7 +1736,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-851c5e0889.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-3ffcc1d8f6.png",
                   "type": "screenshot"
                 }
               ]
@@ -1781,8 +1781,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "shows the available options when the menu is expanded",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 1122,
-      "startedAt": "2026-12-31T18:36:30.249Z",
+      "duration": 1135,
+      "startedAt": "2026-12-31T18:36:51.695Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 31
@@ -1821,20 +1821,20 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 775,
+          "duration": 791,
           "children": [
             {
               "name": "Tess checks whether available options list does not become visible",
               "outcome": "SUCCESS",
-              "duration": 667,
+              "duration": 680,
               "children": [
                 {
                   "name": "Tess clicks on input field",
                   "outcome": "SUCCESS",
-                  "duration": 90,
+                  "duration": 92,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-31T18:36:30.701Z",
+                  "startedAt": "2026-12-31T18:36:52.138Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 36,
@@ -1842,7 +1842,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
+                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
                       "type": "screenshot"
                     }
                   ]
@@ -1850,10 +1850,10 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess waits until available options list does become visible",
                   "outcome": "SUCCESS",
-                  "duration": 37,
+                  "duration": 51,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-12-31T18:36:30.914Z",
+                  "startedAt": "2026-12-31T18:36:52.355Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -1861,14 +1861,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-73a5c81f90.png",
+                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-c70bf94b82.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:30.408Z",
+              "startedAt": "2026-12-31T18:36:51.856Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -1877,7 +1877,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:30.300Z",
+          "startedAt": "2026-12-31T18:36:51.746Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 35,
@@ -1885,7 +1885,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---f0fb5d6b40.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---acb625262b.png",
               "type": "screenshot"
             }
           ]
@@ -1896,7 +1896,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 34,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:31.198Z",
+          "startedAt": "2026-12-31T18:36:52.659Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 36,
@@ -1904,7 +1904,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--01bde73102.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--5d9aa31bca.png",
               "type": "screenshot"
             }
           ]
@@ -2213,28 +2213,28 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:30.249Z",
-          "duration": 1122,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:51.695Z",
+          "duration": 1135,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 775,
+              "duration": 791,
               "children": [
                 {
                   "name": "Tess checks whether available options list does not become visible",
                   "outcome": "SUCCESS",
-                  "duration": 667,
+                  "duration": 680,
                   "children": [
                     {
                       "name": "Tess clicks on input field",
                       "outcome": "SUCCESS",
-                      "duration": 90,
+                      "duration": 92,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:30.701Z",
+                      "startedAt": "2026-12-31T18:36:52.138Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 36,
@@ -2242,7 +2242,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
                           "type": "screenshot"
                         }
                       ]
@@ -2250,10 +2250,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess waits until available options list does become visible",
                       "outcome": "SUCCESS",
-                      "duration": 37,
+                      "duration": 51,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:30.914Z",
+                      "startedAt": "2026-12-31T18:36:52.355Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                         "line": 538,
@@ -2261,14 +2261,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-73a5c81f90.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-c70bf94b82.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:30.408Z",
+                  "startedAt": "2026-12-31T18:36:51.856Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -2277,7 +2277,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:30.300Z",
+              "startedAt": "2026-12-31T18:36:51.746Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 35,
@@ -2285,7 +2285,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---f0fb5d6b40.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---acb625262b.png",
                   "type": "screenshot"
                 }
               ]
@@ -2296,7 +2296,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "duration": 34,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:31.198Z",
+              "startedAt": "2026-12-31T18:36:52.659Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 36,
@@ -2304,7 +2304,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--01bde73102.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--5d9aa31bca.png",
                   "type": "screenshot"
                 }
               ]
@@ -2349,8 +2349,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "selects the desired options",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 1526,
-      "startedAt": "2026-12-31T18:36:09.580Z",
+      "duration": 1538,
+      "startedAt": "2026-12-31T18:36:30.432Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 40
@@ -2389,35 +2389,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 1381,
+          "duration": 1395,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third' ]",
               "outcome": "SUCCESS",
-              "duration": 1294,
+              "duration": 1305,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 660,
+                  "duration": 651,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 474,
+                      "duration": 457,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 473,
+                          "duration": 456,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 65,
+                              "duration": 63,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:10.005Z",
+                              "startedAt": "2026-12-31T18:36:30.858Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -2425,7 +2425,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-e20834453f.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-e20834453f.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -2433,10 +2433,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 42,
+                              "duration": 30,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:10.120Z",
+                              "startedAt": "2026-12-31T18:36:30.979Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -2444,14 +2444,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-ff5af17dcd.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-112d2d09d3.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:09.731Z",
+                          "startedAt": "2026-12-31T18:36:30.585Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -2460,7 +2460,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:09.730Z",
+                      "startedAt": "2026-12-31T18:36:30.584Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -2470,10 +2470,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 98,
+                      "duration": 97,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:10.207Z",
+                      "startedAt": "2026-12-31T18:36:31.043Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -2481,7 +2481,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-0281708ce7.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-a6248a5d02.png",
                           "type": "screenshot"
                         }
                       ]
@@ -2492,7 +2492,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 19,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:10.338Z",
+                      "startedAt": "2026-12-31T18:36:31.183Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -2500,14 +2500,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-81fe6d7075.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-df00d53bc7.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:09.728Z",
+                  "startedAt": "2026-12-31T18:36:30.582Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -2517,25 +2517,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Third'",
                   "outcome": "SUCCESS",
-                  "duration": 594,
+                  "duration": 614,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 425,
+                      "duration": 437,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 424,
+                          "duration": 435,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 47,
+                              "duration": 53,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:10.671Z",
+                              "startedAt": "2026-12-31T18:36:31.517Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -2543,7 +2543,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-d9248c3742.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-d9248c3742.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -2551,10 +2551,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 29,
+                              "duration": 33,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:10.774Z",
+                              "startedAt": "2026-12-31T18:36:31.627Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -2562,14 +2562,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-67dde6c23b.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-67dde6c23b.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:10.411Z",
+                          "startedAt": "2026-12-31T18:36:31.257Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -2578,7 +2578,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:10.410Z",
+                      "startedAt": "2026-12-31T18:36:31.255Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -2588,10 +2588,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 83,
+                      "duration": 94,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:10.837Z",
+                      "startedAt": "2026-12-31T18:36:31.694Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -2599,7 +2599,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-ae4b3f020b.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-82780a7b93.png",
                           "type": "screenshot"
                         }
                       ]
@@ -2607,10 +2607,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 19,
+                      "duration": 16,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:10.952Z",
+                      "startedAt": "2026-12-31T18:36:31.822Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -2618,14 +2618,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-e01a174df6.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-e769b8cfe7.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:10.408Z",
+                  "startedAt": "2026-12-31T18:36:31.254Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -2634,7 +2634,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:09.708Z",
+              "startedAt": "2026-12-31T18:36:30.563Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -2643,7 +2643,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:09.621Z",
+          "startedAt": "2026-12-31T18:36:30.473Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 44,
@@ -2651,7 +2651,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-f2eafaf69e.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-d525ed59a2.png",
               "type": "screenshot"
             }
           ]
@@ -2659,10 +2659,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions() does equal [ \"First\", \"Third\" ]",
           "outcome": "SUCCESS",
-          "duration": 13,
+          "duration": 10,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:11.033Z",
+          "startedAt": "2026-12-31T18:36:31.911Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 45,
@@ -2670,7 +2670,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-8402284d5a.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-7ca64f1890.png",
               "type": "screenshot"
             }
           ]
@@ -3573,43 +3573,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:09.580Z",
-          "duration": 1526,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:30.432Z",
+          "duration": 1538,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 1381,
+              "duration": 1395,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third' ]",
                   "outcome": "SUCCESS",
-                  "duration": 1294,
+                  "duration": 1305,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 660,
+                      "duration": 651,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 474,
+                          "duration": 457,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 473,
+                              "duration": 456,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 65,
+                                  "duration": 63,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:10.005Z",
+                                  "startedAt": "2026-12-31T18:36:30.858Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -3617,7 +3617,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-e20834453f.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-e20834453f.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -3625,10 +3625,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 42,
+                                  "duration": 30,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:10.120Z",
+                                  "startedAt": "2026-12-31T18:36:30.979Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -3636,14 +3636,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-ff5af17dcd.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-112d2d09d3.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:09.731Z",
+                              "startedAt": "2026-12-31T18:36:30.585Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -3652,7 +3652,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:09.730Z",
+                          "startedAt": "2026-12-31T18:36:30.584Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -3662,10 +3662,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 98,
+                          "duration": 97,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:10.207Z",
+                          "startedAt": "2026-12-31T18:36:31.043Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -3673,7 +3673,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-0281708ce7.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-a6248a5d02.png",
                               "type": "screenshot"
                             }
                           ]
@@ -3684,7 +3684,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "duration": 19,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:10.338Z",
+                          "startedAt": "2026-12-31T18:36:31.183Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -3692,14 +3692,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-81fe6d7075.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-df00d53bc7.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:09.728Z",
+                      "startedAt": "2026-12-31T18:36:30.582Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -3709,25 +3709,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Third'",
                       "outcome": "SUCCESS",
-                      "duration": 594,
+                      "duration": 614,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 425,
+                          "duration": 437,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 424,
+                              "duration": 435,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 47,
+                                  "duration": 53,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:10.671Z",
+                                  "startedAt": "2026-12-31T18:36:31.517Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -3735,7 +3735,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-d9248c3742.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-d9248c3742.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -3743,10 +3743,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 29,
+                                  "duration": 33,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:10.774Z",
+                                  "startedAt": "2026-12-31T18:36:31.627Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -3754,14 +3754,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-67dde6c23b.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-67dde6c23b.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:10.411Z",
+                              "startedAt": "2026-12-31T18:36:31.257Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -3770,7 +3770,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:10.410Z",
+                          "startedAt": "2026-12-31T18:36:31.255Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -3780,10 +3780,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 83,
+                          "duration": 94,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:10.837Z",
+                          "startedAt": "2026-12-31T18:36:31.694Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -3791,7 +3791,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-ae4b3f020b.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-82780a7b93.png",
                               "type": "screenshot"
                             }
                           ]
@@ -3799,10 +3799,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 19,
+                          "duration": 16,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:10.952Z",
+                          "startedAt": "2026-12-31T18:36:31.822Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -3810,14 +3810,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-e01a174df6.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-e769b8cfe7.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:10.408Z",
+                      "startedAt": "2026-12-31T18:36:31.254Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -3826,7 +3826,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:09.708Z",
+                  "startedAt": "2026-12-31T18:36:30.563Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -3835,7 +3835,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:09.621Z",
+              "startedAt": "2026-12-31T18:36:30.473Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 44,
@@ -3843,7 +3843,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-f2eafaf69e.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-d525ed59a2.png",
                   "type": "screenshot"
                 }
               ]
@@ -3851,10 +3851,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions() does equal [ \"First\", \"Third\" ]",
               "outcome": "SUCCESS",
-              "duration": 13,
+              "duration": 10,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:11.033Z",
+              "startedAt": "2026-12-31T18:36:31.911Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 45,
@@ -3862,7 +3862,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-8402284d5a.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-7ca64f1890.png",
                   "type": "screenshot"
                 }
               ]
@@ -3907,8 +3907,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "selects the desired options",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 1588,
-      "startedAt": "2026-12-31T18:36:20.248Z",
+      "duration": 1599,
+      "startedAt": "2026-12-31T18:36:40.818Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 40
@@ -3947,35 +3947,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 1437,
+          "duration": 1447,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third' ]",
               "outcome": "SUCCESS",
-              "duration": 1286,
+              "duration": 1307,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 647,
+                  "duration": 635,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 469,
+                      "duration": 452,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 467,
+                          "duration": 451,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 98,
+                              "duration": 82,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:20.777Z",
+                              "startedAt": "2026-12-31T18:36:41.335Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -3983,7 +3983,125 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-ae9a6e0fd6.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-b41d458684.png",
+                                  "type": "screenshot"
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Tess waits until available options list does become visible",
+                              "outcome": "SUCCESS",
+                              "duration": 32,
+                              "children": [],
+                              "type": "Interaction",
+                              "startedAt": "2026-12-31T18:36:41.451Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 103,
+                                "column": 18
+                              },
+                              "artifacts": [
+                                {
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-20636f3062.png",
+                                  "type": "screenshot"
+                                }
+                              ]
+                            }
+                          ],
+                          "type": "Task",
+                          "startedAt": "2026-12-31T18:36:41.052Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 103,
+                            "column": 18
+                          }
+                        }
+                      ],
+                      "type": "Task",
+                      "startedAt": "2026-12-31T18:36:41.051Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 103,
+                        "column": 18
+                      }
+                    },
+                    {
+                      "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
+                      "outcome": "SUCCESS",
+                      "duration": 115,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:36:41.505Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 104,
+                        "column": 19
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--de5c054282.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
+                      "outcome": "SUCCESS",
+                      "duration": 19,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:36:41.643Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
+                        "line": 61,
+                        "column": 13
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-3826e6699f.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:36:41.049Z",
+                  "location": {
+                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                    "line": 51,
+                    "column": 26
+                  }
+                },
+                {
+                  "name": "Tess selects 'Third'",
+                  "outcome": "SUCCESS",
+                  "duration": 633,
+                  "children": [
+                    {
+                      "name": "Tess opens the dropdown",
+                      "outcome": "SUCCESS",
+                      "duration": 431,
+                      "children": [
+                        {
+                          "name": "Tess checks whether available options list does not become visible",
+                          "outcome": "SUCCESS",
+                          "duration": 429,
+                          "children": [
+                            {
+                              "name": "Tess clicks on input field",
+                              "outcome": "SUCCESS",
+                              "duration": 68,
+                              "children": [],
+                              "type": "Interaction",
+                              "startedAt": "2026-12-31T18:36:41.966Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 36,
+                                "column": 27
+                              },
+                              "artifacts": [
+                                {
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-abcbda81a9.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -3994,7 +4112,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               "duration": 34,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:20.910Z",
+                              "startedAt": "2026-12-31T18:36:42.072Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -4002,14 +4120,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-df5240cd87.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-c9ac3488cf.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:20.498Z",
+                          "startedAt": "2026-12-31T18:36:41.707Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -4018,125 +4136,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:20.496Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 103,
-                        "column": 18
-                      }
-                    },
-                    {
-                      "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
-                      "outcome": "SUCCESS",
-                      "duration": 111,
-                      "children": [],
-                      "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:20.967Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 104,
-                        "column": 19
-                      },
-                      "artifacts": [
-                        {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--02412eb1c7.png",
-                          "type": "screenshot"
-                        }
-                      ]
-                    },
-                    {
-                      "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
-                      "outcome": "SUCCESS",
-                      "duration": 20,
-                      "children": [],
-                      "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:21.100Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
-                        "line": 61,
-                        "column": 13
-                      },
-                      "artifacts": [
-                        {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-1bfea45085.png",
-                          "type": "screenshot"
-                        }
-                      ]
-                    }
-                  ],
-                  "type": "Task",
-                  "startedAt": "2026-12-31T18:36:20.494Z",
-                  "location": {
-                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                    "line": 51,
-                    "column": 26
-                  }
-                },
-                {
-                  "name": "Tess selects 'Third'",
-                  "outcome": "SUCCESS",
-                  "duration": 602,
-                  "children": [
-                    {
-                      "name": "Tess opens the dropdown",
-                      "outcome": "SUCCESS",
-                      "duration": 422,
-                      "children": [
-                        {
-                          "name": "Tess checks whether available options list does not become visible",
-                          "outcome": "SUCCESS",
-                          "duration": 421,
-                          "children": [
-                            {
-                              "name": "Tess clicks on input field",
-                              "outcome": "SUCCESS",
-                              "duration": 69,
-                              "children": [],
-                              "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:21.424Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 36,
-                                "column": 27
-                              },
-                              "artifacts": [
-                                {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-51b7dcc08e.png",
-                                  "type": "screenshot"
-                                }
-                              ]
-                            },
-                            {
-                              "name": "Tess waits until available options list does become visible",
-                              "outcome": "SUCCESS",
-                              "duration": 36,
-                              "children": [],
-                              "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:21.527Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 103,
-                                "column": 18
-                              },
-                              "artifacts": [
-                                {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-55bac781a1.png",
-                                  "type": "screenshot"
-                                }
-                              ]
-                            }
-                          ],
-                          "type": "Task",
-                          "startedAt": "2026-12-31T18:36:21.162Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 103,
-                            "column": 18
-                          }
-                        }
-                      ],
-                      "type": "Task",
-                      "startedAt": "2026-12-31T18:36:21.161Z",
+                      "startedAt": "2026-12-31T18:36:41.705Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -4146,10 +4146,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 109,
+                      "duration": 115,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:21.586Z",
+                      "startedAt": "2026-12-31T18:36:42.138Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -4157,7 +4157,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--b51ed8b961.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--f30bbb9d01.png",
                           "type": "screenshot"
                         }
                       ]
@@ -4165,10 +4165,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 21,
+                      "duration": 20,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:21.718Z",
+                      "startedAt": "2026-12-31T18:36:42.286Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -4176,14 +4176,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-e3f686e6b7.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-74762b6cc1.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:21.159Z",
+                  "startedAt": "2026-12-31T18:36:41.704Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -4192,7 +4192,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:20.475Z",
+              "startedAt": "2026-12-31T18:36:41.030Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -4201,7 +4201,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:20.324Z",
+          "startedAt": "2026-12-31T18:36:40.890Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 44,
@@ -4209,7 +4209,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-b65d257a45.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-7f2dae37e0.png",
               "type": "screenshot"
             }
           ]
@@ -4217,10 +4217,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions() does equal [ \"First\", \"Third\" ]",
           "outcome": "SUCCESS",
-          "duration": 14,
+          "duration": 20,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:21.782Z",
+          "startedAt": "2026-12-31T18:36:42.358Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 45,
@@ -4228,7 +4228,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-ebb877485b.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-e45b5c298a.png",
               "type": "screenshot"
             }
           ]
@@ -5131,43 +5131,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:20.248Z",
-          "duration": 1588,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:40.818Z",
+          "duration": 1599,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 1437,
+              "duration": 1447,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third' ]",
                   "outcome": "SUCCESS",
-                  "duration": 1286,
+                  "duration": 1307,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 647,
+                      "duration": 635,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 469,
+                          "duration": 452,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 467,
+                              "duration": 451,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 98,
+                                  "duration": 82,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:20.777Z",
+                                  "startedAt": "2026-12-31T18:36:41.335Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -5175,7 +5175,125 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-ae9a6e0fd6.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-b41d458684.png",
+                                      "type": "screenshot"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Tess waits until available options list does become visible",
+                                  "outcome": "SUCCESS",
+                                  "duration": 32,
+                                  "children": [],
+                                  "type": "Interaction",
+                                  "startedAt": "2026-12-31T18:36:41.451Z",
+                                  "location": {
+                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                    "line": 103,
+                                    "column": 18
+                                  },
+                                  "artifacts": [
+                                    {
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-20636f3062.png",
+                                      "type": "screenshot"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "type": "Task",
+                              "startedAt": "2026-12-31T18:36:41.052Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 103,
+                                "column": 18
+                              }
+                            }
+                          ],
+                          "type": "Task",
+                          "startedAt": "2026-12-31T18:36:41.051Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 103,
+                            "column": 18
+                          }
+                        },
+                        {
+                          "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
+                          "outcome": "SUCCESS",
+                          "duration": 115,
+                          "children": [],
+                          "type": "Interaction",
+                          "startedAt": "2026-12-31T18:36:41.505Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 104,
+                            "column": 19
+                          },
+                          "artifacts": [
+                            {
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--de5c054282.png",
+                              "type": "screenshot"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
+                          "outcome": "SUCCESS",
+                          "duration": 19,
+                          "children": [],
+                          "type": "Interaction",
+                          "startedAt": "2026-12-31T18:36:41.643Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
+                            "line": 61,
+                            "column": 13
+                          },
+                          "artifacts": [
+                            {
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-3826e6699f.png",
+                              "type": "screenshot"
+                            }
+                          ]
+                        }
+                      ],
+                      "type": "Task",
+                      "startedAt": "2026-12-31T18:36:41.049Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 51,
+                        "column": 26
+                      }
+                    },
+                    {
+                      "name": "Tess selects 'Third'",
+                      "outcome": "SUCCESS",
+                      "duration": 633,
+                      "children": [
+                        {
+                          "name": "Tess opens the dropdown",
+                          "outcome": "SUCCESS",
+                          "duration": 431,
+                          "children": [
+                            {
+                              "name": "Tess checks whether available options list does not become visible",
+                              "outcome": "SUCCESS",
+                              "duration": 429,
+                              "children": [
+                                {
+                                  "name": "Tess clicks on input field",
+                                  "outcome": "SUCCESS",
+                                  "duration": 68,
+                                  "children": [],
+                                  "type": "Interaction",
+                                  "startedAt": "2026-12-31T18:36:41.966Z",
+                                  "location": {
+                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                    "line": 36,
+                                    "column": 27
+                                  },
+                                  "artifacts": [
+                                    {
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-abcbda81a9.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -5186,7 +5304,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   "duration": 34,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:20.910Z",
+                                  "startedAt": "2026-12-31T18:36:42.072Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -5194,14 +5312,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-df5240cd87.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-c9ac3488cf.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:20.498Z",
+                              "startedAt": "2026-12-31T18:36:41.707Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -5210,125 +5328,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:20.496Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 103,
-                            "column": 18
-                          }
-                        },
-                        {
-                          "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
-                          "outcome": "SUCCESS",
-                          "duration": 111,
-                          "children": [],
-                          "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:20.967Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 104,
-                            "column": 19
-                          },
-                          "artifacts": [
-                            {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--02412eb1c7.png",
-                              "type": "screenshot"
-                            }
-                          ]
-                        },
-                        {
-                          "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
-                          "outcome": "SUCCESS",
-                          "duration": 20,
-                          "children": [],
-                          "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:21.100Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
-                            "line": 61,
-                            "column": 13
-                          },
-                          "artifacts": [
-                            {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-1bfea45085.png",
-                              "type": "screenshot"
-                            }
-                          ]
-                        }
-                      ],
-                      "type": "Task",
-                      "startedAt": "2026-12-31T18:36:20.494Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 51,
-                        "column": 26
-                      }
-                    },
-                    {
-                      "name": "Tess selects 'Third'",
-                      "outcome": "SUCCESS",
-                      "duration": 602,
-                      "children": [
-                        {
-                          "name": "Tess opens the dropdown",
-                          "outcome": "SUCCESS",
-                          "duration": 422,
-                          "children": [
-                            {
-                              "name": "Tess checks whether available options list does not become visible",
-                              "outcome": "SUCCESS",
-                              "duration": 421,
-                              "children": [
-                                {
-                                  "name": "Tess clicks on input field",
-                                  "outcome": "SUCCESS",
-                                  "duration": 69,
-                                  "children": [],
-                                  "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:21.424Z",
-                                  "location": {
-                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                    "line": 36,
-                                    "column": 27
-                                  },
-                                  "artifacts": [
-                                    {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-51b7dcc08e.png",
-                                      "type": "screenshot"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "name": "Tess waits until available options list does become visible",
-                                  "outcome": "SUCCESS",
-                                  "duration": 36,
-                                  "children": [],
-                                  "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:21.527Z",
-                                  "location": {
-                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                    "line": 103,
-                                    "column": 18
-                                  },
-                                  "artifacts": [
-                                    {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-55bac781a1.png",
-                                      "type": "screenshot"
-                                    }
-                                  ]
-                                }
-                              ],
-                              "type": "Task",
-                              "startedAt": "2026-12-31T18:36:21.162Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 103,
-                                "column": 18
-                              }
-                            }
-                          ],
-                          "type": "Task",
-                          "startedAt": "2026-12-31T18:36:21.161Z",
+                          "startedAt": "2026-12-31T18:36:41.705Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -5338,10 +5338,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 109,
+                          "duration": 115,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:21.586Z",
+                          "startedAt": "2026-12-31T18:36:42.138Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -5349,7 +5349,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--b51ed8b961.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--f30bbb9d01.png",
                               "type": "screenshot"
                             }
                           ]
@@ -5357,10 +5357,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 21,
+                          "duration": 20,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:21.718Z",
+                          "startedAt": "2026-12-31T18:36:42.286Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -5368,14 +5368,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-e3f686e6b7.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-74762b6cc1.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:21.159Z",
+                      "startedAt": "2026-12-31T18:36:41.704Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -5384,7 +5384,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:20.475Z",
+                  "startedAt": "2026-12-31T18:36:41.030Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -5393,7 +5393,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:20.324Z",
+              "startedAt": "2026-12-31T18:36:40.890Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 44,
@@ -5401,7 +5401,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-b65d257a45.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-7f2dae37e0.png",
                   "type": "screenshot"
                 }
               ]
@@ -5409,10 +5409,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions() does equal [ \"First\", \"Third\" ]",
               "outcome": "SUCCESS",
-              "duration": 14,
+              "duration": 20,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:21.782Z",
+              "startedAt": "2026-12-31T18:36:42.358Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 45,
@@ -5420,7 +5420,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-ebb877485b.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-e45b5c298a.png",
                   "type": "screenshot"
                 }
               ]
@@ -5465,8 +5465,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "selects the desired options",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 2643,
-      "startedAt": "2026-12-31T18:36:31.390Z",
+      "duration": 2564,
+      "startedAt": "2026-12-31T18:36:52.838Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 40
@@ -5505,35 +5505,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 2311,
+          "duration": 2245,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third' ]",
               "outcome": "SUCCESS",
-              "duration": 2203,
+              "duration": 2144,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 1103,
+                  "duration": 1059,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 678,
+                      "duration": 664,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 675,
+                          "duration": 649,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 98,
+                              "duration": 86,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:31.855Z",
+                              "startedAt": "2026-12-31T18:36:53.307Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -5541,7 +5541,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -5549,10 +5549,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 35,
+                              "duration": 32,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:32.078Z",
+                              "startedAt": "2026-12-31T18:36:53.518Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -5560,14 +5560,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-757d4af984.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-c7c82178ea.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:31.580Z",
+                          "startedAt": "2026-12-31T18:36:53.032Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -5576,7 +5576,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:31.578Z",
+                      "startedAt": "2026-12-31T18:36:53.017Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -5586,10 +5586,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 99,
+                      "duration": 113,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:32.258Z",
+                      "startedAt": "2026-12-31T18:36:53.684Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -5597,7 +5597,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-590333a3f7.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-6389f48832.png",
                           "type": "screenshot"
                         }
                       ]
@@ -5605,10 +5605,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 14,
+                      "duration": 12,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:32.502Z",
+                      "startedAt": "2026-12-31T18:36:53.932Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -5616,14 +5616,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-590333a3f7.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-6389f48832.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:31.576Z",
+                  "startedAt": "2026-12-31T18:36:53.015Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -5633,25 +5633,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Third'",
                   "outcome": "SUCCESS",
-                  "duration": 1056,
+                  "duration": 1030,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 648,
+                      "duration": 638,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 646,
+                          "duration": 636,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 82,
+                              "duration": 63,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:32.970Z",
+                              "startedAt": "2026-12-31T18:36:54.378Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -5659,7 +5659,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -5667,10 +5667,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 45,
+                              "duration": 39,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:33.177Z",
+                              "startedAt": "2026-12-31T18:36:54.564Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -5678,14 +5678,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-0129294df1.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-3f8273fa2e.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:32.706Z",
+                          "startedAt": "2026-12-31T18:36:54.102Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -5694,7 +5694,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:32.704Z",
+                      "startedAt": "2026-12-31T18:36:54.100Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -5704,10 +5704,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 100,
+                      "duration": 105,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:33.354Z",
+                      "startedAt": "2026-12-31T18:36:54.739Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -5715,7 +5715,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-919461843a.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-69a72770db.png",
                           "type": "screenshot"
                         }
                       ]
@@ -5723,10 +5723,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 16,
+                      "duration": 17,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:33.599Z",
+                      "startedAt": "2026-12-31T18:36:54.969Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -5734,14 +5734,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-df5ec027a9.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-ee836e7dbc.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:32.701Z",
+                  "startedAt": "2026-12-31T18:36:54.098Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -5750,7 +5750,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:31.554Z",
+              "startedAt": "2026-12-31T18:36:52.984Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -5759,7 +5759,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:31.447Z",
+          "startedAt": "2026-12-31T18:36:52.883Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 44,
@@ -5767,7 +5767,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---12a30cfe56.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---add6193b5f.png",
               "type": "screenshot"
             }
           ]
@@ -5775,10 +5775,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions() does equal [ \"First\", \"Third\" ]",
           "outcome": "SUCCESS",
-          "duration": 15,
+          "duration": 12,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:33.880Z",
+          "startedAt": "2026-12-31T18:36:55.249Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 45,
@@ -5786,7 +5786,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--901e7a0afd.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--523c233168.png",
               "type": "screenshot"
             }
           ]
@@ -6689,43 +6689,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:31.390Z",
-          "duration": 2643,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:52.838Z",
+          "duration": 2564,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 2311,
+              "duration": 2245,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third' ]",
                   "outcome": "SUCCESS",
-                  "duration": 2203,
+                  "duration": 2144,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 1103,
+                      "duration": 1059,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 678,
+                          "duration": 664,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 675,
+                              "duration": 649,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 98,
+                                  "duration": 86,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:31.855Z",
+                                  "startedAt": "2026-12-31T18:36:53.307Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -6733,7 +6733,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -6741,10 +6741,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 35,
+                                  "duration": 32,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:32.078Z",
+                                  "startedAt": "2026-12-31T18:36:53.518Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -6752,14 +6752,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-757d4af984.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-c7c82178ea.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:31.580Z",
+                              "startedAt": "2026-12-31T18:36:53.032Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -6768,7 +6768,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:31.578Z",
+                          "startedAt": "2026-12-31T18:36:53.017Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -6778,10 +6778,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 99,
+                          "duration": 113,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:32.258Z",
+                          "startedAt": "2026-12-31T18:36:53.684Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -6789,7 +6789,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-590333a3f7.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-6389f48832.png",
                               "type": "screenshot"
                             }
                           ]
@@ -6797,10 +6797,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 14,
+                          "duration": 12,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:32.502Z",
+                          "startedAt": "2026-12-31T18:36:53.932Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -6808,14 +6808,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-590333a3f7.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-6389f48832.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:31.576Z",
+                      "startedAt": "2026-12-31T18:36:53.015Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -6825,25 +6825,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Third'",
                       "outcome": "SUCCESS",
-                      "duration": 1056,
+                      "duration": 1030,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 648,
+                          "duration": 638,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 646,
+                              "duration": 636,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 82,
+                                  "duration": 63,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:32.970Z",
+                                  "startedAt": "2026-12-31T18:36:54.378Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -6851,7 +6851,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -6859,10 +6859,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 45,
+                                  "duration": 39,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:33.177Z",
+                                  "startedAt": "2026-12-31T18:36:54.564Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -6870,14 +6870,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-0129294df1.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-3f8273fa2e.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:32.706Z",
+                              "startedAt": "2026-12-31T18:36:54.102Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -6886,7 +6886,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:32.704Z",
+                          "startedAt": "2026-12-31T18:36:54.100Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -6896,10 +6896,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 100,
+                          "duration": 105,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:33.354Z",
+                          "startedAt": "2026-12-31T18:36:54.739Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -6907,7 +6907,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-919461843a.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-69a72770db.png",
                               "type": "screenshot"
                             }
                           ]
@@ -6915,10 +6915,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 16,
+                          "duration": 17,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:33.599Z",
+                          "startedAt": "2026-12-31T18:36:54.969Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -6926,14 +6926,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-df5ec027a9.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-ee836e7dbc.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:32.701Z",
+                      "startedAt": "2026-12-31T18:36:54.098Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -6942,7 +6942,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:31.554Z",
+                  "startedAt": "2026-12-31T18:36:52.984Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -6951,7 +6951,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:31.447Z",
+              "startedAt": "2026-12-31T18:36:52.883Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 44,
@@ -6959,7 +6959,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---12a30cfe56.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---add6193b5f.png",
                   "type": "screenshot"
                 }
               ]
@@ -6967,10 +6967,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions() does equal [ \"First\", \"Third\" ]",
               "outcome": "SUCCESS",
-              "duration": 15,
+              "duration": 12,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:33.880Z",
+              "startedAt": "2026-12-31T18:36:55.249Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 45,
@@ -6978,7 +6978,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--901e7a0afd.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--523c233168.png",
                   "type": "screenshot"
                 }
               ]
@@ -7023,8 +7023,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "triggers onChange with selected options",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 1461,
-      "startedAt": "2026-12-31T18:36:11.121Z",
+      "duration": 1430,
+      "startedAt": "2026-12-31T18:36:31.983Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 49
@@ -7063,35 +7063,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 1324,
+          "duration": 1307,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third' ]",
               "outcome": "SUCCESS",
-              "duration": 1239,
+              "duration": 1230,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 616,
+                  "duration": 605,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 449,
+                      "duration": 434,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 446,
+                          "duration": 432,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 69,
+                              "duration": 56,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:11.550Z",
+                              "startedAt": "2026-12-31T18:36:32.398Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -7099,7 +7099,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -7107,10 +7107,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 27,
+                              "duration": 26,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:11.651Z",
+                              "startedAt": "2026-12-31T18:36:32.498Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -7118,14 +7118,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:11.273Z",
+                          "startedAt": "2026-12-31T18:36:32.122Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -7134,7 +7134,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:11.271Z",
+                      "startedAt": "2026-12-31T18:36:32.120Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -7147,7 +7147,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 82,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:11.721Z",
+                      "startedAt": "2026-12-31T18:36:32.556Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -7155,7 +7155,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-b7fb441187.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-f735d55306.png",
                           "type": "screenshot"
                         }
                       ]
@@ -7163,10 +7163,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 10,
+                      "duration": 9,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:11.836Z",
+                      "startedAt": "2026-12-31T18:36:32.681Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -7174,14 +7174,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-206faa826f.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-ac73cb41df.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:11.269Z",
+                  "startedAt": "2026-12-31T18:36:32.117Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -7191,25 +7191,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Third'",
                   "outcome": "SUCCESS",
-                  "duration": 587,
+                  "duration": 591,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 419,
+                      "duration": 414,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 418,
+                          "duration": 411,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 55,
+                              "duration": 54,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:12.163Z",
+                              "startedAt": "2026-12-31T18:36:32.999Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -7217,7 +7217,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-99bd115834.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-99bd115834.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -7225,10 +7225,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 30,
+                              "duration": 28,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:12.251Z",
+                              "startedAt": "2026-12-31T18:36:33.095Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -7236,14 +7236,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-7b7b51b17a.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-7b7b51b17a.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:11.904Z",
+                          "startedAt": "2026-12-31T18:36:32.741Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -7252,7 +7252,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:11.903Z",
+                      "startedAt": "2026-12-31T18:36:32.739Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -7262,10 +7262,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 79,
+                      "duration": 84,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:12.324Z",
+                      "startedAt": "2026-12-31T18:36:33.154Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -7273,7 +7273,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-a2c07a2d3e.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-b9919ef78a.png",
                           "type": "screenshot"
                         }
                       ]
@@ -7281,10 +7281,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 10,
+                      "duration": 9,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:12.436Z",
+                      "startedAt": "2026-12-31T18:36:33.279Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -7292,14 +7292,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-1b79d0f9bd.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-299d6bdd2b.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:11.901Z",
+                  "startedAt": "2026-12-31T18:36:32.738Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -7308,7 +7308,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:11.249Z",
+              "startedAt": "2026-12-31T18:36:32.099Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -7317,7 +7317,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:11.164Z",
+          "startedAt": "2026-12-31T18:36:32.022Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 53,
@@ -7325,7 +7325,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-7d008b4e42.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-149e6715f0.png",
               "type": "screenshot"
             }
           ]
@@ -7336,7 +7336,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 13,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:12.519Z",
+          "startedAt": "2026-12-31T18:36:33.350Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 54,
@@ -7344,7 +7344,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-value-of-page--8402284d5a.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-value-of-page--8402284d5a.png",
               "type": "screenshot"
             }
           ]
@@ -8247,43 +8247,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:11.121Z",
-          "duration": 1461,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:31.983Z",
+          "duration": 1430,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 1324,
+              "duration": 1307,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third' ]",
                   "outcome": "SUCCESS",
-                  "duration": 1239,
+                  "duration": 1230,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 616,
+                      "duration": 605,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 449,
+                          "duration": 434,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 446,
+                              "duration": 432,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 69,
+                                  "duration": 56,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:11.550Z",
+                                  "startedAt": "2026-12-31T18:36:32.398Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -8291,7 +8291,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -8299,10 +8299,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 27,
+                                  "duration": 26,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:11.651Z",
+                                  "startedAt": "2026-12-31T18:36:32.498Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -8310,14 +8310,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:11.273Z",
+                              "startedAt": "2026-12-31T18:36:32.122Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -8326,7 +8326,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:11.271Z",
+                          "startedAt": "2026-12-31T18:36:32.120Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -8339,7 +8339,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "duration": 82,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:11.721Z",
+                          "startedAt": "2026-12-31T18:36:32.556Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -8347,7 +8347,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-b7fb441187.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-f735d55306.png",
                               "type": "screenshot"
                             }
                           ]
@@ -8355,10 +8355,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 10,
+                          "duration": 9,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:11.836Z",
+                          "startedAt": "2026-12-31T18:36:32.681Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -8366,14 +8366,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-206faa826f.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-ac73cb41df.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:11.269Z",
+                      "startedAt": "2026-12-31T18:36:32.117Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -8383,25 +8383,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Third'",
                       "outcome": "SUCCESS",
-                      "duration": 587,
+                      "duration": 591,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 419,
+                          "duration": 414,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 418,
+                              "duration": 411,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 55,
+                                  "duration": 54,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:12.163Z",
+                                  "startedAt": "2026-12-31T18:36:32.999Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -8409,7 +8409,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-99bd115834.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-99bd115834.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -8417,10 +8417,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 30,
+                                  "duration": 28,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:12.251Z",
+                                  "startedAt": "2026-12-31T18:36:33.095Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -8428,14 +8428,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-7b7b51b17a.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-7b7b51b17a.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:11.904Z",
+                              "startedAt": "2026-12-31T18:36:32.741Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -8444,7 +8444,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:11.903Z",
+                          "startedAt": "2026-12-31T18:36:32.739Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -8454,10 +8454,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 79,
+                          "duration": 84,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:12.324Z",
+                          "startedAt": "2026-12-31T18:36:33.154Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -8465,7 +8465,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-a2c07a2d3e.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-b9919ef78a.png",
                               "type": "screenshot"
                             }
                           ]
@@ -8473,10 +8473,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 10,
+                          "duration": 9,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:12.436Z",
+                          "startedAt": "2026-12-31T18:36:33.279Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -8484,14 +8484,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-1b79d0f9bd.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-299d6bdd2b.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:11.901Z",
+                      "startedAt": "2026-12-31T18:36:32.738Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -8500,7 +8500,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:11.249Z",
+                  "startedAt": "2026-12-31T18:36:32.099Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -8509,7 +8509,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:11.164Z",
+              "startedAt": "2026-12-31T18:36:32.022Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 53,
@@ -8517,7 +8517,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-7d008b4e42.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-149e6715f0.png",
                   "type": "screenshot"
                 }
               ]
@@ -8528,7 +8528,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "duration": 13,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:12.519Z",
+              "startedAt": "2026-12-31T18:36:33.350Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 54,
@@ -8536,7 +8536,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-value-of-page--8402284d5a.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-value-of-page--8402284d5a.png",
                   "type": "screenshot"
                 }
               ]
@@ -8581,8 +8581,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "triggers onChange with selected options",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 1604,
-      "startedAt": "2026-12-31T18:36:21.849Z",
+      "duration": 1502,
+      "startedAt": "2026-12-31T18:36:42.430Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 49
@@ -8621,27 +8621,27 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 1450,
+          "duration": 1359,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third' ]",
               "outcome": "SUCCESS",
-              "duration": 1301,
+              "duration": 1222,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 664,
+                  "duration": 616,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 469,
+                      "duration": 449,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 466,
+                          "duration": 447,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
@@ -8649,7 +8649,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               "duration": 90,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:22.402Z",
+                              "startedAt": "2026-12-31T18:36:42.943Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -8657,7 +8657,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3629967fc3.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3629967fc3.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -8665,10 +8665,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 34,
+                              "duration": 31,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:22.514Z",
+                              "startedAt": "2026-12-31T18:36:43.055Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -8676,14 +8676,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-1e3fdf43a8.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-8b5f4b30f6.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:22.103Z",
+                          "startedAt": "2026-12-31T18:36:42.660Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -8692,7 +8692,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:22.100Z",
+                      "startedAt": "2026-12-31T18:36:42.658Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -8702,10 +8702,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 108,
+                      "duration": 110,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:22.571Z",
+                      "startedAt": "2026-12-31T18:36:43.108Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -8713,7 +8713,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--1a1fc31639.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--9b0cfdd0f4.png",
                           "type": "screenshot"
                         }
                       ]
@@ -8721,10 +8721,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 21,
+                      "duration": 10,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:22.711Z",
+                      "startedAt": "2026-12-31T18:36:43.240Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -8732,14 +8732,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-80c16b99c4.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-90562b719f.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:22.098Z",
+                  "startedAt": "2026-12-31T18:36:42.655Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -8749,25 +8749,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Third'",
                   "outcome": "SUCCESS",
-                  "duration": 597,
+                  "duration": 571,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 431,
+                      "duration": 401,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 428,
+                          "duration": 399,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 63,
+                              "duration": 66,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:23.074Z",
+                              "startedAt": "2026-12-31T18:36:43.549Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -8775,7 +8775,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -8783,10 +8783,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 35,
+                              "duration": 30,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:23.159Z",
+                              "startedAt": "2026-12-31T18:36:43.637Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -8794,14 +8794,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-2fccb07490.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-18a66f39c7.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:22.786Z",
+                          "startedAt": "2026-12-31T18:36:43.290Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -8810,7 +8810,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:22.784Z",
+                      "startedAt": "2026-12-31T18:36:43.288Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -8820,10 +8820,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 109,
+                      "duration": 112,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:23.216Z",
+                      "startedAt": "2026-12-31T18:36:43.690Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -8831,7 +8831,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--d0e20d575e.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--e08776720e.png",
                           "type": "screenshot"
                         }
                       ]
@@ -8842,7 +8842,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 12,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:23.346Z",
+                      "startedAt": "2026-12-31T18:36:43.824Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -8850,14 +8850,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-c465b49a45.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-06869360e4.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:22.782Z",
+                  "startedAt": "2026-12-31T18:36:43.287Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -8866,7 +8866,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:22.078Z",
+              "startedAt": "2026-12-31T18:36:42.636Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -8875,7 +8875,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:21.929Z",
+          "startedAt": "2026-12-31T18:36:42.499Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 53,
@@ -8883,7 +8883,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-witho-9f22603d62.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-witho-d6282ef3a7.png",
               "type": "screenshot"
             }
           ]
@@ -8894,7 +8894,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 14,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:23.400Z",
+          "startedAt": "2026-12-31T18:36:43.878Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 54,
@@ -8902,7 +8902,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-value-of-page-elemen-4dd21ac4fa.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-value-of-page-elemen-9112a4ab2d.png",
               "type": "screenshot"
             }
           ]
@@ -9805,35 +9805,35 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:21.849Z",
-          "duration": 1604,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:42.430Z",
+          "duration": 1502,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 1450,
+              "duration": 1359,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third' ]",
                   "outcome": "SUCCESS",
-                  "duration": 1301,
+                  "duration": 1222,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 664,
+                      "duration": 616,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 469,
+                          "duration": 449,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 466,
+                              "duration": 447,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
@@ -9841,7 +9841,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   "duration": 90,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:22.402Z",
+                                  "startedAt": "2026-12-31T18:36:42.943Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -9849,7 +9849,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3629967fc3.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3629967fc3.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -9857,10 +9857,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 34,
+                                  "duration": 31,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:22.514Z",
+                                  "startedAt": "2026-12-31T18:36:43.055Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -9868,14 +9868,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-1e3fdf43a8.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-8b5f4b30f6.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:22.103Z",
+                              "startedAt": "2026-12-31T18:36:42.660Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -9884,7 +9884,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:22.100Z",
+                          "startedAt": "2026-12-31T18:36:42.658Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -9894,10 +9894,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 108,
+                          "duration": 110,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:22.571Z",
+                          "startedAt": "2026-12-31T18:36:43.108Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -9905,7 +9905,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--1a1fc31639.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--9b0cfdd0f4.png",
                               "type": "screenshot"
                             }
                           ]
@@ -9913,10 +9913,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 21,
+                          "duration": 10,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:22.711Z",
+                          "startedAt": "2026-12-31T18:36:43.240Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -9924,14 +9924,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-80c16b99c4.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-90562b719f.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:22.098Z",
+                      "startedAt": "2026-12-31T18:36:42.655Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -9941,25 +9941,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Third'",
                       "outcome": "SUCCESS",
-                      "duration": 597,
+                      "duration": 571,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 431,
+                          "duration": 401,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 428,
+                              "duration": 399,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 63,
+                                  "duration": 66,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:23.074Z",
+                                  "startedAt": "2026-12-31T18:36:43.549Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -9967,7 +9967,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -9975,10 +9975,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 35,
+                                  "duration": 30,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:23.159Z",
+                                  "startedAt": "2026-12-31T18:36:43.637Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -9986,14 +9986,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-2fccb07490.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-18a66f39c7.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:22.786Z",
+                              "startedAt": "2026-12-31T18:36:43.290Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -10002,7 +10002,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:22.784Z",
+                          "startedAt": "2026-12-31T18:36:43.288Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -10012,10 +10012,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 109,
+                          "duration": 112,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:23.216Z",
+                          "startedAt": "2026-12-31T18:36:43.690Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -10023,7 +10023,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--d0e20d575e.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--e08776720e.png",
                               "type": "screenshot"
                             }
                           ]
@@ -10034,7 +10034,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "duration": 12,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:23.346Z",
+                          "startedAt": "2026-12-31T18:36:43.824Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -10042,14 +10042,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-c465b49a45.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-06869360e4.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:22.782Z",
+                      "startedAt": "2026-12-31T18:36:43.287Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -10058,7 +10058,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:22.078Z",
+                  "startedAt": "2026-12-31T18:36:42.636Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -10067,7 +10067,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:21.929Z",
+              "startedAt": "2026-12-31T18:36:42.499Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 53,
@@ -10075,7 +10075,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-witho-9f22603d62.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-witho-d6282ef3a7.png",
                   "type": "screenshot"
                 }
               ]
@@ -10086,7 +10086,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "duration": 14,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:23.400Z",
+              "startedAt": "2026-12-31T18:36:43.878Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 54,
@@ -10094,7 +10094,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-value-of-page-elemen-4dd21ac4fa.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-value-of-page-elemen-9112a4ab2d.png",
                   "type": "screenshot"
                 }
               ]
@@ -10139,8 +10139,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "triggers onChange with selected options",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 2482,
-      "startedAt": "2026-12-31T18:36:34.049Z",
+      "duration": 2464,
+      "startedAt": "2026-12-31T18:36:55.415Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 49
@@ -10179,35 +10179,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 2156,
+          "duration": 2138,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third' ]",
               "outcome": "SUCCESS",
-              "duration": 2042,
+              "duration": 2038,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 995,
+                  "duration": 1002,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 631,
+                      "duration": 647,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 629,
+                          "duration": 645,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 76,
+                              "duration": 83,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:34.510Z",
+                              "startedAt": "2026-12-31T18:36:55.860Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -10215,7 +10215,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -10223,10 +10223,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 34,
+                              "duration": 31,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:34.709Z",
+                              "startedAt": "2026-12-31T18:36:56.067Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -10234,14 +10234,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-bb47a9b1c2.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-ffd4de4ad4.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:34.235Z",
+                          "startedAt": "2026-12-31T18:36:55.584Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -10250,7 +10250,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:34.233Z",
+                      "startedAt": "2026-12-31T18:36:55.582Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -10260,10 +10260,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 87,
+                      "duration": 96,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:34.866Z",
+                      "startedAt": "2026-12-31T18:36:56.231Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -10271,7 +10271,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-ba44ea9c68.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-81e228f2e4.png",
                           "type": "screenshot"
                         }
                       ]
@@ -10279,10 +10279,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 13,
+                      "duration": 9,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:35.087Z",
+                      "startedAt": "2026-12-31T18:36:56.452Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -10290,14 +10290,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-ee653bbcf9.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-0da2ac6951.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:34.228Z",
+                  "startedAt": "2026-12-31T18:36:55.581Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -10307,25 +10307,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Third'",
                   "outcome": "SUCCESS",
-                  "duration": 1004,
+                  "duration": 993,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 616,
+                      "duration": 615,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 615,
+                          "duration": 612,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 70,
+                              "duration": 76,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:35.502Z",
+                              "startedAt": "2026-12-31T18:36:56.865Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -10333,7 +10333,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -10341,10 +10341,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 32,
+                              "duration": 31,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:35.696Z",
+                              "startedAt": "2026-12-31T18:36:57.064Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -10352,14 +10352,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-8fbd7b257f.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-ad0b7a15d0.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:35.243Z",
+                          "startedAt": "2026-12-31T18:36:56.604Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -10368,7 +10368,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:35.242Z",
+                      "startedAt": "2026-12-31T18:36:56.602Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -10378,10 +10378,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 94,
+                      "duration": 90,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:35.860Z",
+                      "startedAt": "2026-12-31T18:36:57.219Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -10389,7 +10389,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-a804f8d533.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-84d41f938b.png",
                           "type": "screenshot"
                         }
                       ]
@@ -10397,10 +10397,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 14,
+                      "duration": 19,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:36.089Z",
+                      "startedAt": "2026-12-31T18:36:57.442Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -10408,14 +10408,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-9542577b2e.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-e6bd148dc8.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:35.240Z",
+                  "startedAt": "2026-12-31T18:36:56.600Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -10424,7 +10424,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:34.202Z",
+              "startedAt": "2026-12-31T18:36:55.555Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -10433,7 +10433,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:34.088Z",
+          "startedAt": "2026-12-31T18:36:55.455Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 53,
@@ -10441,7 +10441,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-withoncha-101a3928e3.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-withoncha-de2aec950e.png",
               "type": "screenshot"
             }
           ]
@@ -10449,10 +10449,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that the value of page element located by css ('[data-testid=\"selected-options\"]') does eventually equal \"[\"First\",\"Third\"]\"",
           "outcome": "SUCCESS",
-          "duration": 16,
+          "duration": 14,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:36.376Z",
+          "startedAt": "2026-12-31T18:36:57.724Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 54,
@@ -10460,7 +10460,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-value-of-page-element-lo-7fa46d06d3.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-value-of-page-element-lo-7fa46d06d3.png",
               "type": "screenshot"
             }
           ]
@@ -11363,43 +11363,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:34.049Z",
-          "duration": 2482,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:55.415Z",
+          "duration": 2464,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 2156,
+              "duration": 2138,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third' ]",
                   "outcome": "SUCCESS",
-                  "duration": 2042,
+                  "duration": 2038,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 995,
+                      "duration": 1002,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 631,
+                          "duration": 647,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 629,
+                              "duration": 645,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 76,
+                                  "duration": 83,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:34.510Z",
+                                  "startedAt": "2026-12-31T18:36:55.860Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -11407,7 +11407,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -11415,10 +11415,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 34,
+                                  "duration": 31,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:34.709Z",
+                                  "startedAt": "2026-12-31T18:36:56.067Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -11426,14 +11426,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-bb47a9b1c2.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-ffd4de4ad4.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:34.235Z",
+                              "startedAt": "2026-12-31T18:36:55.584Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -11442,7 +11442,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:34.233Z",
+                          "startedAt": "2026-12-31T18:36:55.582Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -11452,10 +11452,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 87,
+                          "duration": 96,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:34.866Z",
+                          "startedAt": "2026-12-31T18:36:56.231Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -11463,7 +11463,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-ba44ea9c68.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-81e228f2e4.png",
                               "type": "screenshot"
                             }
                           ]
@@ -11471,10 +11471,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 13,
+                          "duration": 9,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:35.087Z",
+                          "startedAt": "2026-12-31T18:36:56.452Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -11482,14 +11482,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-ee653bbcf9.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-0da2ac6951.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:34.228Z",
+                      "startedAt": "2026-12-31T18:36:55.581Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -11499,25 +11499,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Third'",
                       "outcome": "SUCCESS",
-                      "duration": 1004,
+                      "duration": 993,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 616,
+                          "duration": 615,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 615,
+                              "duration": 612,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 70,
+                                  "duration": 76,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:35.502Z",
+                                  "startedAt": "2026-12-31T18:36:56.865Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -11525,7 +11525,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -11533,10 +11533,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 32,
+                                  "duration": 31,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:35.696Z",
+                                  "startedAt": "2026-12-31T18:36:57.064Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -11544,14 +11544,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-8fbd7b257f.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-ad0b7a15d0.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:35.243Z",
+                              "startedAt": "2026-12-31T18:36:56.604Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -11560,7 +11560,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:35.242Z",
+                          "startedAt": "2026-12-31T18:36:56.602Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -11570,10 +11570,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 94,
+                          "duration": 90,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:35.860Z",
+                          "startedAt": "2026-12-31T18:36:57.219Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -11581,7 +11581,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-a804f8d533.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-84d41f938b.png",
                               "type": "screenshot"
                             }
                           ]
@@ -11589,10 +11589,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 14,
+                          "duration": 19,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:36.089Z",
+                          "startedAt": "2026-12-31T18:36:57.442Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -11600,14 +11600,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-9542577b2e.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-e6bd148dc8.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:35.240Z",
+                      "startedAt": "2026-12-31T18:36:56.600Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -11616,7 +11616,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:34.202Z",
+                  "startedAt": "2026-12-31T18:36:55.555Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -11625,7 +11625,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:34.088Z",
+              "startedAt": "2026-12-31T18:36:55.455Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 53,
@@ -11633,7 +11633,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-withoncha-101a3928e3.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-withoncha-de2aec950e.png",
                   "type": "screenshot"
                 }
               ]
@@ -11641,10 +11641,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that the value of page element located by css ('[data-testid=\"selected-options\"]') does eventually equal \"[\"First\",\"Third\"]\"",
               "outcome": "SUCCESS",
-              "duration": 16,
+              "duration": 14,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:36.376Z",
+              "startedAt": "2026-12-31T18:36:57.724Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 54,
@@ -11652,7 +11652,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-value-of-page-element-lo-7fa46d06d3.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-value-of-page-element-lo-7fa46d06d3.png",
                   "type": "screenshot"
                 }
               ]
@@ -11697,8 +11697,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "allows for selected options to be deselected",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 2238,
-      "startedAt": "2026-12-31T18:36:12.600Z",
+      "duration": 2185,
+      "startedAt": "2026-12-31T18:36:33.428Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 61
@@ -11737,35 +11737,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 1877,
+          "duration": 1868,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 1798,
+              "duration": 1793,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 582,
+                  "duration": 596,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 431,
+                      "duration": 442,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 430,
+                          "duration": 441,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 61,
+                              "duration": 68,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:13.025Z",
+                              "startedAt": "2026-12-31T18:36:33.836Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -11773,243 +11773,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
-                                  "type": "screenshot"
-                                }
-                              ]
-                            },
-                            {
-                              "name": "Tess waits until available options list does become visible",
-                              "outcome": "SUCCESS",
-                              "duration": 31,
-                              "children": [],
-                              "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:13.119Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 103,
-                                "column": 18
-                              },
-                              "artifacts": [
-                                {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
-                                  "type": "screenshot"
-                                }
-                              ]
-                            }
-                          ],
-                          "type": "Task",
-                          "startedAt": "2026-12-31T18:36:12.751Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 103,
-                            "column": 18
-                          }
-                        }
-                      ],
-                      "type": "Task",
-                      "startedAt": "2026-12-31T18:36:12.750Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 103,
-                        "column": 18
-                      }
-                    },
-                    {
-                      "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
-                      "outcome": "SUCCESS",
-                      "duration": 86,
-                      "children": [],
-                      "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:13.183Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 104,
-                        "column": 19
-                      },
-                      "artifacts": [
-                        {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-4b44fba418.png",
-                          "type": "screenshot"
-                        }
-                      ]
-                    },
-                    {
-                      "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
-                      "outcome": "SUCCESS",
-                      "duration": 7,
-                      "children": [],
-                      "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:13.302Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
-                        "line": 61,
-                        "column": 13
-                      },
-                      "artifacts": [
-                        {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-40e9340afe.png",
-                          "type": "screenshot"
-                        }
-                      ]
-                    }
-                  ],
-                  "type": "Task",
-                  "startedAt": "2026-12-31T18:36:12.748Z",
-                  "location": {
-                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                    "line": 51,
-                    "column": 26
-                  }
-                },
-                {
-                  "name": "Tess selects 'Third'",
-                  "outcome": "SUCCESS",
-                  "duration": 591,
-                  "children": [
-                    {
-                      "name": "Tess opens the dropdown",
-                      "outcome": "SUCCESS",
-                      "duration": 419,
-                      "children": [
-                        {
-                          "name": "Tess checks whether available options list does not become visible",
-                          "outcome": "SUCCESS",
-                          "duration": 417,
-                          "children": [
-                            {
-                              "name": "Tess clicks on input field",
-                              "outcome": "SUCCESS",
-                              "duration": 53,
-                              "children": [],
-                              "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:13.615Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 36,
-                                "column": 27
-                              },
-                              "artifacts": [
-                                {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-99bd115834.png",
-                                  "type": "screenshot"
-                                }
-                              ]
-                            },
-                            {
-                              "name": "Tess waits until available options list does become visible",
-                              "outcome": "SUCCESS",
-                              "duration": 26,
-                              "children": [],
-                              "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:13.702Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 103,
-                                "column": 18
-                              },
-                              "artifacts": [
-                                {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-7b7b51b17a.png",
-                                  "type": "screenshot"
-                                }
-                              ]
-                            }
-                          ],
-                          "type": "Task",
-                          "startedAt": "2026-12-31T18:36:13.353Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 103,
-                            "column": 18
-                          }
-                        }
-                      ],
-                      "type": "Task",
-                      "startedAt": "2026-12-31T18:36:13.351Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 103,
-                        "column": 18
-                      }
-                    },
-                    {
-                      "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
-                      "outcome": "SUCCESS",
-                      "duration": 82,
-                      "children": [],
-                      "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:13.771Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 104,
-                        "column": 19
-                      },
-                      "artifacts": [
-                        {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-b9919ef78a.png",
-                          "type": "screenshot"
-                        }
-                      ]
-                    },
-                    {
-                      "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
-                      "outcome": "SUCCESS",
-                      "duration": 12,
-                      "children": [],
-                      "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:13.885Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
-                        "line": 61,
-                        "column": 13
-                      },
-                      "artifacts": [
-                        {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-299d6bdd2b.png",
-                          "type": "screenshot"
-                        }
-                      ]
-                    }
-                  ],
-                  "type": "Task",
-                  "startedAt": "2026-12-31T18:36:13.348Z",
-                  "location": {
-                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                    "line": 51,
-                    "column": 26
-                  }
-                },
-                {
-                  "name": "Tess selects 'Second'",
-                  "outcome": "SUCCESS",
-                  "duration": 575,
-                  "children": [
-                    {
-                      "name": "Tess opens the dropdown",
-                      "outcome": "SUCCESS",
-                      "duration": 416,
-                      "children": [
-                        {
-                          "name": "Tess checks whether available options list does not become visible",
-                          "outcome": "SUCCESS",
-                          "duration": 414,
-                          "children": [
-                            {
-                              "name": "Tess clicks on input field",
-                              "outcome": "SUCCESS",
-                              "duration": 51,
-                              "children": [],
-                              "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:14.217Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 36,
-                                "column": 27
-                              },
-                              "artifacts": [
-                                {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-264d461086.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -12020,7 +11784,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               "duration": 30,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:14.300Z",
+                              "startedAt": "2026-12-31T18:36:33.936Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -12028,14 +11792,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-ab477adc1c.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:13.958Z",
+                          "startedAt": "2026-12-31T18:36:33.564Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -12044,7 +11808,243 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:13.956Z",
+                      "startedAt": "2026-12-31T18:36:33.563Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 103,
+                        "column": 18
+                      }
+                    },
+                    {
+                      "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
+                      "outcome": "SUCCESS",
+                      "duration": 81,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:36:34.007Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 104,
+                        "column": 19
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-dbe3103b38.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
+                      "outcome": "SUCCESS",
+                      "duration": 7,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:36:34.120Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
+                        "line": 61,
+                        "column": 13
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-1f6cb8b113.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:36:33.561Z",
+                  "location": {
+                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                    "line": 51,
+                    "column": 26
+                  }
+                },
+                {
+                  "name": "Tess selects 'Third'",
+                  "outcome": "SUCCESS",
+                  "duration": 563,
+                  "children": [
+                    {
+                      "name": "Tess opens the dropdown",
+                      "outcome": "SUCCESS",
+                      "duration": 396,
+                      "children": [
+                        {
+                          "name": "Tess checks whether available options list does not become visible",
+                          "outcome": "SUCCESS",
+                          "duration": 394,
+                          "children": [
+                            {
+                              "name": "Tess clicks on input field",
+                              "outcome": "SUCCESS",
+                              "duration": 44,
+                              "children": [],
+                              "type": "Interaction",
+                              "startedAt": "2026-12-31T18:36:34.442Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 36,
+                                "column": 27
+                              },
+                              "artifacts": [
+                                {
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-99bd115834.png",
+                                  "type": "screenshot"
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Tess waits until available options list does become visible",
+                              "outcome": "SUCCESS",
+                              "duration": 25,
+                              "children": [],
+                              "type": "Interaction",
+                              "startedAt": "2026-12-31T18:36:34.519Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 103,
+                                "column": 18
+                              },
+                              "artifacts": [
+                                {
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-06c5b589b4.png",
+                                  "type": "screenshot"
+                                }
+                              ]
+                            }
+                          ],
+                          "type": "Task",
+                          "startedAt": "2026-12-31T18:36:34.180Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 103,
+                            "column": 18
+                          }
+                        }
+                      ],
+                      "type": "Task",
+                      "startedAt": "2026-12-31T18:36:34.178Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 103,
+                        "column": 18
+                      }
+                    },
+                    {
+                      "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
+                      "outcome": "SUCCESS",
+                      "duration": 79,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:36:34.575Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 104,
+                        "column": 19
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-5f3ee261c5.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
+                      "outcome": "SUCCESS",
+                      "duration": 12,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:36:34.687Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
+                        "line": 61,
+                        "column": 13
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-558afe7914.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:36:34.175Z",
+                  "location": {
+                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                    "line": 51,
+                    "column": 26
+                  }
+                },
+                {
+                  "name": "Tess selects 'Second'",
+                  "outcome": "SUCCESS",
+                  "duration": 585,
+                  "children": [
+                    {
+                      "name": "Tess opens the dropdown",
+                      "outcome": "SUCCESS",
+                      "duration": 413,
+                      "children": [
+                        {
+                          "name": "Tess checks whether available options list does not become visible",
+                          "outcome": "SUCCESS",
+                          "duration": 411,
+                          "children": [
+                            {
+                              "name": "Tess clicks on input field",
+                              "outcome": "SUCCESS",
+                              "duration": 56,
+                              "children": [],
+                              "type": "Interaction",
+                              "startedAt": "2026-12-31T18:36:35.014Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 36,
+                                "column": 27
+                              },
+                              "artifacts": [
+                                {
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-264d461086.png",
+                                  "type": "screenshot"
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Tess waits until available options list does become visible",
+                              "outcome": "SUCCESS",
+                              "duration": 27,
+                              "children": [],
+                              "type": "Interaction",
+                              "startedAt": "2026-12-31T18:36:35.111Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 103,
+                                "column": 18
+                              },
+                              "artifacts": [
+                                {
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-ab477adc1c.png",
+                                  "type": "screenshot"
+                                }
+                              ]
+                            }
+                          ],
+                          "type": "Task",
+                          "startedAt": "2026-12-31T18:36:34.757Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 103,
+                            "column": 18
+                          }
+                        }
+                      ],
+                      "type": "Task",
+                      "startedAt": "2026-12-31T18:36:34.755Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -12054,10 +12054,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 80,
+                      "duration": 84,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:14.374Z",
+                      "startedAt": "2026-12-31T18:36:35.170Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -12065,7 +12065,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-78d77b3050.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-da3dee88b8.png",
                           "type": "screenshot"
                         }
                       ]
@@ -12076,7 +12076,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 12,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:14.486Z",
+                      "startedAt": "2026-12-31T18:36:35.297Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -12084,14 +12084,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-d7d8087f3a.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-7a4731ad00.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:13.955Z",
+                  "startedAt": "2026-12-31T18:36:34.754Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -12100,7 +12100,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:12.732Z",
+              "startedAt": "2026-12-31T18:36:33.546Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -12109,7 +12109,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:12.653Z",
+          "startedAt": "2026-12-31T18:36:33.471Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 65,
@@ -12117,7 +12117,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-2f53be4a46.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-c34aaeaa35.png",
               "type": "screenshot"
             }
           ]
@@ -12125,25 +12125,25 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 175,
+          "duration": 153,
           "children": [
             {
               "name": "Tess iterates over [ 'First' ]",
               "outcome": "SUCCESS",
-              "duration": 173,
+              "duration": 150,
               "children": [
                 {
                   "name": "Tess deselects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 159,
+                  "duration": 138,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 77,
+                      "duration": 66,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:14.591Z",
+                      "startedAt": "2026-12-31T18:36:35.388Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -12151,7 +12151,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-46cf2a30d6.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-46cf2a30d6.png",
                           "type": "screenshot"
                         }
                       ]
@@ -12159,10 +12159,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 12,
+                      "duration": 9,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:14.705Z",
+                      "startedAt": "2026-12-31T18:36:35.485Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -12170,14 +12170,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-46cf2a30d6.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-46cf2a30d6.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:14.589Z",
+                  "startedAt": "2026-12-31T18:36:35.385Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -12186,7 +12186,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:14.575Z",
+              "startedAt": "2026-12-31T18:36:35.373Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -12195,7 +12195,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:14.573Z",
+          "startedAt": "2026-12-31T18:36:35.370Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 66,
@@ -12203,7 +12203,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-46cf2a30d6.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-46cf2a30d6.png",
               "type": "screenshot"
             }
           ]
@@ -12214,7 +12214,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 9,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:14.779Z",
+          "startedAt": "2026-12-31T18:36:35.554Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 67,
@@ -12222,7 +12222,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-46cf2a30d6.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-46cf2a30d6.png",
               "type": "screenshot"
             }
           ]
@@ -13737,43 +13737,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:12.600Z",
-          "duration": 2238,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:33.428Z",
+          "duration": 2185,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 1877,
+              "duration": 1868,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 1798,
+                  "duration": 1793,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 582,
+                      "duration": 596,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 431,
+                          "duration": 442,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 430,
+                              "duration": 441,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 61,
+                                  "duration": 68,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:13.025Z",
+                                  "startedAt": "2026-12-31T18:36:33.836Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -13781,243 +13781,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
-                                      "type": "screenshot"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "name": "Tess waits until available options list does become visible",
-                                  "outcome": "SUCCESS",
-                                  "duration": 31,
-                                  "children": [],
-                                  "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:13.119Z",
-                                  "location": {
-                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                    "line": 103,
-                                    "column": 18
-                                  },
-                                  "artifacts": [
-                                    {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
-                                      "type": "screenshot"
-                                    }
-                                  ]
-                                }
-                              ],
-                              "type": "Task",
-                              "startedAt": "2026-12-31T18:36:12.751Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 103,
-                                "column": 18
-                              }
-                            }
-                          ],
-                          "type": "Task",
-                          "startedAt": "2026-12-31T18:36:12.750Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 103,
-                            "column": 18
-                          }
-                        },
-                        {
-                          "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
-                          "outcome": "SUCCESS",
-                          "duration": 86,
-                          "children": [],
-                          "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:13.183Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 104,
-                            "column": 19
-                          },
-                          "artifacts": [
-                            {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-4b44fba418.png",
-                              "type": "screenshot"
-                            }
-                          ]
-                        },
-                        {
-                          "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
-                          "outcome": "SUCCESS",
-                          "duration": 7,
-                          "children": [],
-                          "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:13.302Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
-                            "line": 61,
-                            "column": 13
-                          },
-                          "artifacts": [
-                            {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-40e9340afe.png",
-                              "type": "screenshot"
-                            }
-                          ]
-                        }
-                      ],
-                      "type": "Task",
-                      "startedAt": "2026-12-31T18:36:12.748Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 51,
-                        "column": 26
-                      }
-                    },
-                    {
-                      "name": "Tess selects 'Third'",
-                      "outcome": "SUCCESS",
-                      "duration": 591,
-                      "children": [
-                        {
-                          "name": "Tess opens the dropdown",
-                          "outcome": "SUCCESS",
-                          "duration": 419,
-                          "children": [
-                            {
-                              "name": "Tess checks whether available options list does not become visible",
-                              "outcome": "SUCCESS",
-                              "duration": 417,
-                              "children": [
-                                {
-                                  "name": "Tess clicks on input field",
-                                  "outcome": "SUCCESS",
-                                  "duration": 53,
-                                  "children": [],
-                                  "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:13.615Z",
-                                  "location": {
-                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                    "line": 36,
-                                    "column": 27
-                                  },
-                                  "artifacts": [
-                                    {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-99bd115834.png",
-                                      "type": "screenshot"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "name": "Tess waits until available options list does become visible",
-                                  "outcome": "SUCCESS",
-                                  "duration": 26,
-                                  "children": [],
-                                  "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:13.702Z",
-                                  "location": {
-                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                    "line": 103,
-                                    "column": 18
-                                  },
-                                  "artifacts": [
-                                    {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-7b7b51b17a.png",
-                                      "type": "screenshot"
-                                    }
-                                  ]
-                                }
-                              ],
-                              "type": "Task",
-                              "startedAt": "2026-12-31T18:36:13.353Z",
-                              "location": {
-                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                "line": 103,
-                                "column": 18
-                              }
-                            }
-                          ],
-                          "type": "Task",
-                          "startedAt": "2026-12-31T18:36:13.351Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 103,
-                            "column": 18
-                          }
-                        },
-                        {
-                          "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
-                          "outcome": "SUCCESS",
-                          "duration": 82,
-                          "children": [],
-                          "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:13.771Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                            "line": 104,
-                            "column": 19
-                          },
-                          "artifacts": [
-                            {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-b9919ef78a.png",
-                              "type": "screenshot"
-                            }
-                          ]
-                        },
-                        {
-                          "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
-                          "outcome": "SUCCESS",
-                          "duration": 12,
-                          "children": [],
-                          "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:13.885Z",
-                          "location": {
-                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
-                            "line": 61,
-                            "column": 13
-                          },
-                          "artifacts": [
-                            {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-299d6bdd2b.png",
-                              "type": "screenshot"
-                            }
-                          ]
-                        }
-                      ],
-                      "type": "Task",
-                      "startedAt": "2026-12-31T18:36:13.348Z",
-                      "location": {
-                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                        "line": 51,
-                        "column": 26
-                      }
-                    },
-                    {
-                      "name": "Tess selects 'Second'",
-                      "outcome": "SUCCESS",
-                      "duration": 575,
-                      "children": [
-                        {
-                          "name": "Tess opens the dropdown",
-                          "outcome": "SUCCESS",
-                          "duration": 416,
-                          "children": [
-                            {
-                              "name": "Tess checks whether available options list does not become visible",
-                              "outcome": "SUCCESS",
-                              "duration": 414,
-                              "children": [
-                                {
-                                  "name": "Tess clicks on input field",
-                                  "outcome": "SUCCESS",
-                                  "duration": 51,
-                                  "children": [],
-                                  "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:14.217Z",
-                                  "location": {
-                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
-                                    "line": 36,
-                                    "column": 27
-                                  },
-                                  "artifacts": [
-                                    {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-264d461086.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-161e96d66a.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -14028,7 +13792,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   "duration": 30,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:14.300Z",
+                                  "startedAt": "2026-12-31T18:36:33.936Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -14036,14 +13800,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-ab477adc1c.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-51fd418501.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:13.958Z",
+                              "startedAt": "2026-12-31T18:36:33.564Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -14052,7 +13816,243 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:13.956Z",
+                          "startedAt": "2026-12-31T18:36:33.563Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 103,
+                            "column": 18
+                          }
+                        },
+                        {
+                          "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
+                          "outcome": "SUCCESS",
+                          "duration": 81,
+                          "children": [],
+                          "type": "Interaction",
+                          "startedAt": "2026-12-31T18:36:34.007Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 104,
+                            "column": 19
+                          },
+                          "artifacts": [
+                            {
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-dbe3103b38.png",
+                              "type": "screenshot"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
+                          "outcome": "SUCCESS",
+                          "duration": 7,
+                          "children": [],
+                          "type": "Interaction",
+                          "startedAt": "2026-12-31T18:36:34.120Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
+                            "line": 61,
+                            "column": 13
+                          },
+                          "artifacts": [
+                            {
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-1f6cb8b113.png",
+                              "type": "screenshot"
+                            }
+                          ]
+                        }
+                      ],
+                      "type": "Task",
+                      "startedAt": "2026-12-31T18:36:33.561Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 51,
+                        "column": 26
+                      }
+                    },
+                    {
+                      "name": "Tess selects 'Third'",
+                      "outcome": "SUCCESS",
+                      "duration": 563,
+                      "children": [
+                        {
+                          "name": "Tess opens the dropdown",
+                          "outcome": "SUCCESS",
+                          "duration": 396,
+                          "children": [
+                            {
+                              "name": "Tess checks whether available options list does not become visible",
+                              "outcome": "SUCCESS",
+                              "duration": 394,
+                              "children": [
+                                {
+                                  "name": "Tess clicks on input field",
+                                  "outcome": "SUCCESS",
+                                  "duration": 44,
+                                  "children": [],
+                                  "type": "Interaction",
+                                  "startedAt": "2026-12-31T18:36:34.442Z",
+                                  "location": {
+                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                    "line": 36,
+                                    "column": 27
+                                  },
+                                  "artifacts": [
+                                    {
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-99bd115834.png",
+                                      "type": "screenshot"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Tess waits until available options list does become visible",
+                                  "outcome": "SUCCESS",
+                                  "duration": 25,
+                                  "children": [],
+                                  "type": "Interaction",
+                                  "startedAt": "2026-12-31T18:36:34.519Z",
+                                  "location": {
+                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                    "line": 103,
+                                    "column": 18
+                                  },
+                                  "artifacts": [
+                                    {
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-06c5b589b4.png",
+                                      "type": "screenshot"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "type": "Task",
+                              "startedAt": "2026-12-31T18:36:34.180Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 103,
+                                "column": 18
+                              }
+                            }
+                          ],
+                          "type": "Task",
+                          "startedAt": "2026-12-31T18:36:34.178Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 103,
+                            "column": 18
+                          }
+                        },
+                        {
+                          "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
+                          "outcome": "SUCCESS",
+                          "duration": 79,
+                          "children": [],
+                          "type": "Interaction",
+                          "startedAt": "2026-12-31T18:36:34.575Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                            "line": 104,
+                            "column": 19
+                          },
+                          "artifacts": [
+                            {
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-5f3ee261c5.png",
+                              "type": "screenshot"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
+                          "outcome": "SUCCESS",
+                          "duration": 12,
+                          "children": [],
+                          "type": "Interaction",
+                          "startedAt": "2026-12-31T18:36:34.687Z",
+                          "location": {
+                            "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
+                            "line": 61,
+                            "column": 13
+                          },
+                          "artifacts": [
+                            {
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-558afe7914.png",
+                              "type": "screenshot"
+                            }
+                          ]
+                        }
+                      ],
+                      "type": "Task",
+                      "startedAt": "2026-12-31T18:36:34.175Z",
+                      "location": {
+                        "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                        "line": 51,
+                        "column": 26
+                      }
+                    },
+                    {
+                      "name": "Tess selects 'Second'",
+                      "outcome": "SUCCESS",
+                      "duration": 585,
+                      "children": [
+                        {
+                          "name": "Tess opens the dropdown",
+                          "outcome": "SUCCESS",
+                          "duration": 413,
+                          "children": [
+                            {
+                              "name": "Tess checks whether available options list does not become visible",
+                              "outcome": "SUCCESS",
+                              "duration": 411,
+                              "children": [
+                                {
+                                  "name": "Tess clicks on input field",
+                                  "outcome": "SUCCESS",
+                                  "duration": 56,
+                                  "children": [],
+                                  "type": "Interaction",
+                                  "startedAt": "2026-12-31T18:36:35.014Z",
+                                  "location": {
+                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                    "line": 36,
+                                    "column": 27
+                                  },
+                                  "artifacts": [
+                                    {
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-264d461086.png",
+                                      "type": "screenshot"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Tess waits until available options list does become visible",
+                                  "outcome": "SUCCESS",
+                                  "duration": 27,
+                                  "children": [],
+                                  "type": "Interaction",
+                                  "startedAt": "2026-12-31T18:36:35.111Z",
+                                  "location": {
+                                    "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                    "line": 103,
+                                    "column": 18
+                                  },
+                                  "artifacts": [
+                                    {
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-ab477adc1c.png",
+                                      "type": "screenshot"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "type": "Task",
+                              "startedAt": "2026-12-31T18:36:34.757Z",
+                              "location": {
+                                "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
+                                "line": 103,
+                                "column": 18
+                              }
+                            }
+                          ],
+                          "type": "Task",
+                          "startedAt": "2026-12-31T18:36:34.755Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -14062,10 +14062,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 80,
+                          "duration": 84,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:14.374Z",
+                          "startedAt": "2026-12-31T18:36:35.170Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -14073,7 +14073,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-78d77b3050.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-da3dee88b8.png",
                               "type": "screenshot"
                             }
                           ]
@@ -14084,7 +14084,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "duration": 12,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:14.486Z",
+                          "startedAt": "2026-12-31T18:36:35.297Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -14092,14 +14092,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-d7d8087f3a.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-7a4731ad00.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:13.955Z",
+                      "startedAt": "2026-12-31T18:36:34.754Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -14108,7 +14108,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:12.732Z",
+                  "startedAt": "2026-12-31T18:36:33.546Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -14117,7 +14117,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:12.653Z",
+              "startedAt": "2026-12-31T18:36:33.471Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 65,
@@ -14125,7 +14125,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-2f53be4a46.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-c34aaeaa35.png",
                   "type": "screenshot"
                 }
               ]
@@ -14133,25 +14133,25 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 175,
+              "duration": 153,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First' ]",
                   "outcome": "SUCCESS",
-                  "duration": 173,
+                  "duration": 150,
                   "children": [
                     {
                       "name": "Tess deselects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 159,
+                      "duration": 138,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 77,
+                          "duration": 66,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:14.591Z",
+                          "startedAt": "2026-12-31T18:36:35.388Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -14159,7 +14159,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-46cf2a30d6.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-46cf2a30d6.png",
                               "type": "screenshot"
                             }
                           ]
@@ -14167,10 +14167,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 12,
+                          "duration": 9,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:14.705Z",
+                          "startedAt": "2026-12-31T18:36:35.485Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -14178,14 +14178,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-46cf2a30d6.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-46cf2a30d6.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:14.589Z",
+                      "startedAt": "2026-12-31T18:36:35.385Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -14194,7 +14194,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:14.575Z",
+                  "startedAt": "2026-12-31T18:36:35.373Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -14203,7 +14203,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:14.573Z",
+              "startedAt": "2026-12-31T18:36:35.370Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 66,
@@ -14211,7 +14211,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-46cf2a30d6.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-46cf2a30d6.png",
                   "type": "screenshot"
                 }
               ]
@@ -14222,7 +14222,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "duration": 9,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:14.779Z",
+              "startedAt": "2026-12-31T18:36:35.554Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 67,
@@ -14230,7 +14230,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-46cf2a30d6.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-46cf2a30d6.png",
                   "type": "screenshot"
                 }
               ]
@@ -14275,8 +14275,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "allows for selected options to be deselected",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 2368,
-      "startedAt": "2026-12-31T18:36:23.469Z",
+      "duration": 2302,
+      "startedAt": "2026-12-31T18:36:43.946Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 61
@@ -14315,35 +14315,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 2008,
+          "duration": 1962,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 1868,
+              "duration": 1830,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 628,
+                  "duration": 612,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 454,
+                      "duration": 450,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 453,
+                          "duration": 449,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 92,
+                              "duration": 95,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:23.981Z",
+                              "startedAt": "2026-12-31T18:36:44.439Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -14351,7 +14351,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3629967fc3.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3629967fc3.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -14359,10 +14359,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 36,
+                              "duration": 34,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:24.096Z",
+                              "startedAt": "2026-12-31T18:36:44.555Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -14370,14 +14370,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-207ceb086e.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-8b5f4b30f6.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:23.700Z",
+                          "startedAt": "2026-12-31T18:36:44.160Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -14386,7 +14386,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:23.699Z",
+                      "startedAt": "2026-12-31T18:36:44.159Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -14396,10 +14396,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 120,
+                      "duration": 107,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:24.154Z",
+                      "startedAt": "2026-12-31T18:36:44.611Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -14407,7 +14407,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--8dfbcf2b09.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--39c08a6dad.png",
                           "type": "screenshot"
                         }
                       ]
@@ -14415,10 +14415,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 9,
+                      "duration": 8,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:24.297Z",
+                      "startedAt": "2026-12-31T18:36:44.741Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -14426,14 +14426,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-5843886f77.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-03e3074908.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:23.697Z",
+                  "startedAt": "2026-12-31T18:36:44.157Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -14443,25 +14443,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Third'",
                   "outcome": "SUCCESS",
-                  "duration": 597,
+                  "duration": 585,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 414,
+                      "duration": 417,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 411,
+                          "duration": 414,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 74,
+                              "duration": 78,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:24.613Z",
+                              "startedAt": "2026-12-31T18:36:45.054Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -14469,7 +14469,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -14480,7 +14480,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               "duration": 31,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:24.709Z",
+                              "startedAt": "2026-12-31T18:36:45.154Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -14488,14 +14488,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-8f273a53f0.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-6eb260a478.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:24.349Z",
+                          "startedAt": "2026-12-31T18:36:44.792Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -14504,7 +14504,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:24.347Z",
+                      "startedAt": "2026-12-31T18:36:44.789Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -14514,10 +14514,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 111,
+                      "duration": 109,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:24.762Z",
+                      "startedAt": "2026-12-31T18:36:45.208Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -14525,7 +14525,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--ac15514bdb.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--738a8b4202.png",
                           "type": "screenshot"
                         }
                       ]
@@ -14533,10 +14533,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 15,
+                      "duration": 13,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:24.895Z",
+                      "startedAt": "2026-12-31T18:36:45.339Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -14544,14 +14544,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-86b92a8a3b.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-77a038b968.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:24.344Z",
+                  "startedAt": "2026-12-31T18:36:44.787Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -14561,25 +14561,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Second'",
                   "outcome": "SUCCESS",
-                  "duration": 592,
+                  "duration": 583,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 423,
+                      "duration": 411,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 422,
+                          "duration": 410,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 82,
+                              "duration": 66,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:25.222Z",
+                              "startedAt": "2026-12-31T18:36:45.649Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -14587,7 +14587,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3f18f5ed09.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3f18f5ed09.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -14595,10 +14595,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 35,
+                              "duration": 30,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:25.326Z",
+                              "startedAt": "2026-12-31T18:36:45.738Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -14606,14 +14606,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-42d5a03bbe.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-ade4792884.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:24.960Z",
+                          "startedAt": "2026-12-31T18:36:45.390Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -14622,7 +14622,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:24.959Z",
+                      "startedAt": "2026-12-31T18:36:45.389Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -14632,10 +14632,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 106,
+                      "duration": 99,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:25.384Z",
+                      "startedAt": "2026-12-31T18:36:45.802Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -14643,7 +14643,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--5833bedddf.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--1c615f839f.png",
                           "type": "screenshot"
                         }
                       ]
@@ -14651,10 +14651,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 16,
+                      "duration": 15,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:25.512Z",
+                      "startedAt": "2026-12-31T18:36:45.934Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -14662,14 +14662,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-3214bdf31c.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-b321653454.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:24.957Z",
+                  "startedAt": "2026-12-31T18:36:45.387Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -14678,7 +14678,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:23.681Z",
+              "startedAt": "2026-12-31T18:36:44.140Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -14687,7 +14687,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:23.541Z",
+          "startedAt": "2026-12-31T18:36:44.008Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 65,
@@ -14695,7 +14695,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-b3b5c2ce8d.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-ae19722f7f.png",
               "type": "screenshot"
             }
           ]
@@ -14703,25 +14703,25 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 189,
+          "duration": 176,
           "children": [
             {
               "name": "Tess iterates over [ 'First' ]",
               "outcome": "SUCCESS",
-              "duration": 187,
+              "duration": 174,
               "children": [
                 {
                   "name": "Tess deselects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 174,
+                  "duration": 161,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 118,
+                      "duration": 106,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:25.588Z",
+                      "startedAt": "2026-12-31T18:36:46.010Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -14729,7 +14729,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-57d8f4d6e4.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-57d8f4d6e4.png",
                           "type": "screenshot"
                         }
                       ]
@@ -14737,10 +14737,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 11,
+                      "duration": 10,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:25.729Z",
+                      "startedAt": "2026-12-31T18:36:46.138Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -14748,14 +14748,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-57d8f4d6e4.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-57d8f4d6e4.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:25.586Z",
+                  "startedAt": "2026-12-31T18:36:46.007Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -14764,7 +14764,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:25.573Z",
+              "startedAt": "2026-12-31T18:36:45.994Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -14773,7 +14773,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:25.571Z",
+          "startedAt": "2026-12-31T18:36:45.992Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 66,
@@ -14781,7 +14781,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-57d8f4d6e4.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-57d8f4d6e4.png",
               "type": "screenshot"
             }
           ]
@@ -14792,7 +14792,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 11,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:25.782Z",
+          "startedAt": "2026-12-31T18:36:46.190Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 67,
@@ -14800,7 +14800,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-57d8f4d6e4.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-57d8f4d6e4.png",
               "type": "screenshot"
             }
           ]
@@ -16315,43 +16315,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:23.469Z",
-          "duration": 2368,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:43.946Z",
+          "duration": 2302,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 2008,
+              "duration": 1962,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 1868,
+                  "duration": 1830,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 628,
+                      "duration": 612,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 454,
+                          "duration": 450,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 453,
+                              "duration": 449,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 92,
+                                  "duration": 95,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:23.981Z",
+                                  "startedAt": "2026-12-31T18:36:44.439Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -16359,7 +16359,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3629967fc3.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3629967fc3.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -16367,10 +16367,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 36,
+                                  "duration": 34,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:24.096Z",
+                                  "startedAt": "2026-12-31T18:36:44.555Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -16378,14 +16378,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-207ceb086e.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-8b5f4b30f6.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:23.700Z",
+                              "startedAt": "2026-12-31T18:36:44.160Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -16394,7 +16394,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:23.699Z",
+                          "startedAt": "2026-12-31T18:36:44.159Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -16404,10 +16404,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 120,
+                          "duration": 107,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:24.154Z",
+                          "startedAt": "2026-12-31T18:36:44.611Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -16415,7 +16415,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--8dfbcf2b09.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--39c08a6dad.png",
                               "type": "screenshot"
                             }
                           ]
@@ -16423,10 +16423,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 9,
+                          "duration": 8,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:24.297Z",
+                          "startedAt": "2026-12-31T18:36:44.741Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -16434,14 +16434,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-5843886f77.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-03e3074908.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:23.697Z",
+                      "startedAt": "2026-12-31T18:36:44.157Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -16451,25 +16451,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Third'",
                       "outcome": "SUCCESS",
-                      "duration": 597,
+                      "duration": 585,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 414,
+                          "duration": 417,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 411,
+                              "duration": 414,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 74,
+                                  "duration": 78,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:24.613Z",
+                                  "startedAt": "2026-12-31T18:36:45.054Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -16477,7 +16477,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -16488,7 +16488,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   "duration": 31,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:24.709Z",
+                                  "startedAt": "2026-12-31T18:36:45.154Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -16496,14 +16496,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-8f273a53f0.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-6eb260a478.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:24.349Z",
+                              "startedAt": "2026-12-31T18:36:44.792Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -16512,7 +16512,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:24.347Z",
+                          "startedAt": "2026-12-31T18:36:44.789Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -16522,10 +16522,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 111,
+                          "duration": 109,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:24.762Z",
+                          "startedAt": "2026-12-31T18:36:45.208Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -16533,7 +16533,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--ac15514bdb.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--738a8b4202.png",
                               "type": "screenshot"
                             }
                           ]
@@ -16541,10 +16541,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 15,
+                          "duration": 13,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:24.895Z",
+                          "startedAt": "2026-12-31T18:36:45.339Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -16552,14 +16552,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-86b92a8a3b.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-77a038b968.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:24.344Z",
+                      "startedAt": "2026-12-31T18:36:44.787Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -16569,25 +16569,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Second'",
                       "outcome": "SUCCESS",
-                      "duration": 592,
+                      "duration": 583,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 423,
+                          "duration": 411,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 422,
+                              "duration": 410,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 82,
+                                  "duration": 66,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:25.222Z",
+                                  "startedAt": "2026-12-31T18:36:45.649Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -16595,7 +16595,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3f18f5ed09.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3f18f5ed09.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -16603,10 +16603,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 35,
+                                  "duration": 30,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:25.326Z",
+                                  "startedAt": "2026-12-31T18:36:45.738Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -16614,14 +16614,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-42d5a03bbe.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-ade4792884.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:24.960Z",
+                              "startedAt": "2026-12-31T18:36:45.390Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -16630,7 +16630,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:24.959Z",
+                          "startedAt": "2026-12-31T18:36:45.389Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -16640,10 +16640,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 106,
+                          "duration": 99,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:25.384Z",
+                          "startedAt": "2026-12-31T18:36:45.802Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -16651,7 +16651,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--5833bedddf.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--1c615f839f.png",
                               "type": "screenshot"
                             }
                           ]
@@ -16659,10 +16659,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 16,
+                          "duration": 15,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:25.512Z",
+                          "startedAt": "2026-12-31T18:36:45.934Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -16670,14 +16670,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-3214bdf31c.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-b321653454.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:24.957Z",
+                      "startedAt": "2026-12-31T18:36:45.387Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -16686,7 +16686,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:23.681Z",
+                  "startedAt": "2026-12-31T18:36:44.140Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -16695,7 +16695,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:23.541Z",
+              "startedAt": "2026-12-31T18:36:44.008Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 65,
@@ -16703,7 +16703,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-b3b5c2ce8d.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-ae19722f7f.png",
                   "type": "screenshot"
                 }
               ]
@@ -16711,25 +16711,25 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 189,
+              "duration": 176,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First' ]",
                   "outcome": "SUCCESS",
-                  "duration": 187,
+                  "duration": 174,
                   "children": [
                     {
                       "name": "Tess deselects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 174,
+                      "duration": 161,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 118,
+                          "duration": 106,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:25.588Z",
+                          "startedAt": "2026-12-31T18:36:46.010Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -16737,7 +16737,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-57d8f4d6e4.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-57d8f4d6e4.png",
                               "type": "screenshot"
                             }
                           ]
@@ -16745,10 +16745,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 11,
+                          "duration": 10,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:25.729Z",
+                          "startedAt": "2026-12-31T18:36:46.138Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -16756,14 +16756,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-57d8f4d6e4.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-57d8f4d6e4.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:25.586Z",
+                      "startedAt": "2026-12-31T18:36:46.007Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -16772,7 +16772,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:25.573Z",
+                  "startedAt": "2026-12-31T18:36:45.994Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -16781,7 +16781,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:25.571Z",
+              "startedAt": "2026-12-31T18:36:45.992Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 66,
@@ -16789,7 +16789,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-57d8f4d6e4.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-57d8f4d6e4.png",
                   "type": "screenshot"
                 }
               ]
@@ -16800,7 +16800,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "duration": 11,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:25.782Z",
+              "startedAt": "2026-12-31T18:36:46.190Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 67,
@@ -16808,7 +16808,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-57d8f4d6e4.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-57d8f4d6e4.png",
                   "type": "screenshot"
                 }
               ]
@@ -16853,8 +16853,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "allows for selected options to be deselected",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 3976,
-      "startedAt": "2026-12-31T18:36:36.544Z",
+      "duration": 3914,
+      "startedAt": "2026-12-31T18:36:57.891Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 61
@@ -16893,35 +16893,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 3165,
+          "duration": 3122,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Third', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 3064,
+              "duration": 3021,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 1037,
+                  "duration": 1001,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 660,
+                      "duration": 645,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 658,
+                          "duration": 644,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 84,
+                              "duration": 79,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:36.986Z",
+                              "startedAt": "2026-12-31T18:36:58.331Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -16929,7 +16929,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -16937,10 +16937,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 35,
+                              "duration": 34,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:37.195Z",
+                              "startedAt": "2026-12-31T18:36:58.533Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -16948,14 +16948,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-239d0177d3.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-c7c82178ea.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:36.712Z",
+                          "startedAt": "2026-12-31T18:36:58.055Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -16964,7 +16964,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:36.710Z",
+                      "startedAt": "2026-12-31T18:36:58.054Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -16974,10 +16974,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 97,
+                      "duration": 91,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:37.372Z",
+                      "startedAt": "2026-12-31T18:36:58.702Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -16985,7 +16985,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-590333a3f7.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-81e228f2e4.png",
                           "type": "screenshot"
                         }
                       ]
@@ -16993,10 +16993,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 10,
+                      "duration": 15,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:37.605Z",
+                      "startedAt": "2026-12-31T18:36:58.916Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -17004,14 +17004,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-799c7d086e.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-0a4aecbe74.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:36.709Z",
+                  "startedAt": "2026-12-31T18:36:58.052Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -17021,25 +17021,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Third'",
                   "outcome": "SUCCESS",
-                  "duration": 976,
+                  "duration": 983,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 605,
+                      "duration": 617,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 603,
+                          "duration": 615,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 63,
+                              "duration": 71,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:38.037Z",
+                              "startedAt": "2026-12-31T18:36:59.336Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -17047,7 +17047,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -17055,10 +17055,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 32,
+                              "duration": 34,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:38.225Z",
+                              "startedAt": "2026-12-31T18:36:59.533Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -17066,14 +17066,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-e3d35c5e32.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-2702ba412a.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:37.776Z",
+                          "startedAt": "2026-12-31T18:36:59.074Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -17082,7 +17082,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:37.774Z",
+                      "startedAt": "2026-12-31T18:36:59.072Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -17092,10 +17092,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 87,
+                      "duration": 101,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:38.381Z",
+                      "startedAt": "2026-12-31T18:36:59.691Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -17103,7 +17103,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-84d41f938b.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-5b38f16d43.png",
                           "type": "screenshot"
                         }
                       ]
@@ -17111,10 +17111,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                       "outcome": "SUCCESS",
-                      "duration": 25,
+                      "duration": 14,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:38.601Z",
+                      "startedAt": "2026-12-31T18:36:59.917Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -17122,14 +17122,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-ea84170cd8.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-db50137bcf.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:37.773Z",
+                  "startedAt": "2026-12-31T18:36:59.069Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -17139,25 +17139,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Second'",
                   "outcome": "SUCCESS",
-                  "duration": 987,
+                  "duration": 979,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 610,
+                      "duration": 613,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 608,
+                          "duration": 611,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 72,
+                              "duration": 65,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:39.028Z",
+                              "startedAt": "2026-12-31T18:37:00.342Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -17165,7 +17165,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-bf42ffa6f5.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-bf42ffa6f5.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -17173,10 +17173,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 32,
+                              "duration": 29,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:39.224Z",
+                              "startedAt": "2026-12-31T18:37:00.530Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -17184,14 +17184,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-a6798813ab.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-7caf83b450.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:38.769Z",
+                          "startedAt": "2026-12-31T18:37:00.079Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -17200,7 +17200,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:38.767Z",
+                      "startedAt": "2026-12-31T18:37:00.077Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -17210,10 +17210,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 91,
+                      "duration": 84,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:39.378Z",
+                      "startedAt": "2026-12-31T18:37:00.692Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -17221,7 +17221,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-3b9fea4bd8.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-3b9fea4bd8.png",
                           "type": "screenshot"
                         }
                       ]
@@ -17229,10 +17229,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 21,
+                      "duration": 22,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:39.591Z",
+                      "startedAt": "2026-12-31T18:37:00.910Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -17240,14 +17240,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-0199311529.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-c63b797563.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:38.766Z",
+                  "startedAt": "2026-12-31T18:37:00.075Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -17256,7 +17256,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:36.689Z",
+              "startedAt": "2026-12-31T18:36:58.033Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -17265,7 +17265,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:36.588Z",
+          "startedAt": "2026-12-31T18:36:57.932Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 65,
@@ -17273,7 +17273,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---532258b45d.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---80f13e512d.png",
               "type": "screenshot"
             }
           ]
@@ -17286,12 +17286,12 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess iterates over [ 'First' ]",
               "outcome": "SUCCESS",
-              "duration": 350,
+              "duration": 349,
               "children": [
                 {
                   "name": "Tess deselects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 337,
+                  "duration": 335,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
@@ -17299,7 +17299,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 81,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:39.904Z",
+                      "startedAt": "2026-12-31T18:37:01.194Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -17307,7 +17307,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-3689ccd4ee.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-3689ccd4ee.png",
                           "type": "screenshot"
                         }
                       ]
@@ -17315,10 +17315,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 11,
+                      "duration": 9,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:40.106Z",
+                      "startedAt": "2026-12-31T18:37:01.398Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -17326,14 +17326,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-3689ccd4ee.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-3689ccd4ee.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:39.902Z",
+                  "startedAt": "2026-12-31T18:37:01.193Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -17342,7 +17342,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:39.889Z",
+              "startedAt": "2026-12-31T18:37:01.179Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -17351,7 +17351,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:39.887Z",
+          "startedAt": "2026-12-31T18:37:01.177Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 66,
@@ -17359,7 +17359,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---3689ccd4ee.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---3689ccd4ee.png",
               "type": "screenshot"
             }
           ]
@@ -17367,10 +17367,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions() does equal [ \"Third\", \"Second\" ]",
           "outcome": "SUCCESS",
-          "duration": 10,
+          "duration": 11,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:40.361Z",
+          "startedAt": "2026-12-31T18:37:01.649Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 67,
@@ -17378,7 +17378,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--3689ccd4ee.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--3689ccd4ee.png",
               "type": "screenshot"
             }
           ]
@@ -18893,43 +18893,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:36.544Z",
-          "duration": 3976,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:57.891Z",
+          "duration": 3914,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 3165,
+              "duration": 3122,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Third', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 3064,
+                  "duration": 3021,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 1037,
+                      "duration": 1001,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 660,
+                          "duration": 645,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 658,
+                              "duration": 644,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 84,
+                                  "duration": 79,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:36.986Z",
+                                  "startedAt": "2026-12-31T18:36:58.331Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -18937,7 +18937,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-f0e2156098.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -18945,10 +18945,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 35,
+                                  "duration": 34,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:37.195Z",
+                                  "startedAt": "2026-12-31T18:36:58.533Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -18956,14 +18956,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-239d0177d3.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-c7c82178ea.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:36.712Z",
+                              "startedAt": "2026-12-31T18:36:58.055Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -18972,7 +18972,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:36.710Z",
+                          "startedAt": "2026-12-31T18:36:58.054Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -18982,10 +18982,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 97,
+                          "duration": 91,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:37.372Z",
+                          "startedAt": "2026-12-31T18:36:58.702Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -18993,7 +18993,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-590333a3f7.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-81e228f2e4.png",
                               "type": "screenshot"
                             }
                           ]
@@ -19001,10 +19001,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 10,
+                          "duration": 15,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:37.605Z",
+                          "startedAt": "2026-12-31T18:36:58.916Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -19012,14 +19012,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-799c7d086e.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-0a4aecbe74.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:36.709Z",
+                      "startedAt": "2026-12-31T18:36:58.052Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -19029,25 +19029,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Third'",
                       "outcome": "SUCCESS",
-                      "duration": 976,
+                      "duration": 983,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 605,
+                          "duration": 617,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 603,
+                              "duration": 615,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 63,
+                                  "duration": 71,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:38.037Z",
+                                  "startedAt": "2026-12-31T18:36:59.336Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -19055,7 +19055,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -19063,10 +19063,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 32,
+                                  "duration": 34,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:38.225Z",
+                                  "startedAt": "2026-12-31T18:36:59.533Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -19074,14 +19074,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-e3d35c5e32.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-2702ba412a.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:37.776Z",
+                              "startedAt": "2026-12-31T18:36:59.074Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -19090,7 +19090,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:37.774Z",
+                          "startedAt": "2026-12-31T18:36:59.072Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -19100,10 +19100,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 87,
+                          "duration": 101,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:38.381Z",
+                          "startedAt": "2026-12-31T18:36:59.691Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -19111,7 +19111,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-84d41f938b.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-5b38f16d43.png",
                               "type": "screenshot"
                             }
                           ]
@@ -19119,10 +19119,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Third\"",
                           "outcome": "SUCCESS",
-                          "duration": 25,
+                          "duration": 14,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:38.601Z",
+                          "startedAt": "2026-12-31T18:36:59.917Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -19130,14 +19130,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-ea84170cd8.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-db50137bcf.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:37.773Z",
+                      "startedAt": "2026-12-31T18:36:59.069Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -19147,25 +19147,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Second'",
                       "outcome": "SUCCESS",
-                      "duration": 987,
+                      "duration": 979,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 610,
+                          "duration": 613,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 608,
+                              "duration": 611,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 72,
+                                  "duration": 65,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:39.028Z",
+                                  "startedAt": "2026-12-31T18:37:00.342Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -19173,7 +19173,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-bf42ffa6f5.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-bf42ffa6f5.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -19181,10 +19181,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 32,
+                                  "duration": 29,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:39.224Z",
+                                  "startedAt": "2026-12-31T18:37:00.530Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -19192,14 +19192,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-a6798813ab.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-7caf83b450.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:38.769Z",
+                              "startedAt": "2026-12-31T18:37:00.079Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -19208,7 +19208,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:38.767Z",
+                          "startedAt": "2026-12-31T18:37:00.077Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -19218,10 +19218,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 91,
+                          "duration": 84,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:39.378Z",
+                          "startedAt": "2026-12-31T18:37:00.692Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -19229,7 +19229,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-3b9fea4bd8.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-3b9fea4bd8.png",
                               "type": "screenshot"
                             }
                           ]
@@ -19237,10 +19237,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 21,
+                          "duration": 22,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:39.591Z",
+                          "startedAt": "2026-12-31T18:37:00.910Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -19248,14 +19248,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-0199311529.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-c63b797563.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:38.766Z",
+                      "startedAt": "2026-12-31T18:37:00.075Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -19264,7 +19264,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:36.689Z",
+                  "startedAt": "2026-12-31T18:36:58.033Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -19273,7 +19273,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:36.588Z",
+              "startedAt": "2026-12-31T18:36:57.932Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 65,
@@ -19281,7 +19281,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---532258b45d.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---80f13e512d.png",
                   "type": "screenshot"
                 }
               ]
@@ -19294,12 +19294,12 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess iterates over [ 'First' ]",
                   "outcome": "SUCCESS",
-                  "duration": 350,
+                  "duration": 349,
                   "children": [
                     {
                       "name": "Tess deselects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 337,
+                      "duration": 335,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
@@ -19307,7 +19307,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "duration": 81,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:39.904Z",
+                          "startedAt": "2026-12-31T18:37:01.194Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -19315,7 +19315,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-3689ccd4ee.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-3689ccd4ee.png",
                               "type": "screenshot"
                             }
                           ]
@@ -19323,10 +19323,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 11,
+                          "duration": 9,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:40.106Z",
+                          "startedAt": "2026-12-31T18:37:01.398Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -19334,14 +19334,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-3689ccd4ee.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-3689ccd4ee.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:39.902Z",
+                      "startedAt": "2026-12-31T18:37:01.193Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -19350,7 +19350,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:39.889Z",
+                  "startedAt": "2026-12-31T18:37:01.179Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -19359,7 +19359,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:39.887Z",
+              "startedAt": "2026-12-31T18:37:01.177Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 66,
@@ -19367,7 +19367,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---3689ccd4ee.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---3689ccd4ee.png",
                   "type": "screenshot"
                 }
               ]
@@ -19375,10 +19375,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions() does equal [ \"Third\", \"Second\" ]",
               "outcome": "SUCCESS",
-              "duration": 10,
+              "duration": 11,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:40.361Z",
+              "startedAt": "2026-12-31T18:37:01.649Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 67,
@@ -19386,7 +19386,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--3689ccd4ee.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--3689ccd4ee.png",
                   "type": "screenshot"
                 }
               ]
@@ -19431,8 +19431,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "goes back to showing the placeholder when all the selected options get deselected",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 1793,
-      "startedAt": "2026-12-31T18:36:14.864Z",
+      "duration": 1810,
+      "startedAt": "2026-12-31T18:36:35.633Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 71
@@ -19471,35 +19471,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 1284,
+          "duration": 1267,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 1196,
+              "duration": 1188,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 589,
+                  "duration": 590,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 438,
+                      "duration": 439,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 436,
+                          "duration": 438,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 69,
+                              "duration": 64,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:15.283Z",
+                              "startedAt": "2026-12-31T18:36:36.040Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -19507,7 +19507,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-927d38e7f2.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-927d38e7f2.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -19518,7 +19518,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               "duration": 30,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:15.386Z",
+                              "startedAt": "2026-12-31T18:36:36.136Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -19526,14 +19526,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-33b4b7b25c.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-33b4b7b25c.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:15.011Z",
+                          "startedAt": "2026-12-31T18:36:35.769Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -19542,7 +19542,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:15.009Z",
+                      "startedAt": "2026-12-31T18:36:35.768Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -19552,10 +19552,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 87,
+                      "duration": 78,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:15.449Z",
+                      "startedAt": "2026-12-31T18:36:36.209Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -19563,7 +19563,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-72349b9de9.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-2f384a2fb5.png",
                           "type": "screenshot"
                         }
                       ]
@@ -19571,10 +19571,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 6,
+                      "duration": 5,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:15.569Z",
+                      "startedAt": "2026-12-31T18:36:36.320Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -19582,14 +19582,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-b82df32a69.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-18f287f252.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:15.008Z",
+                  "startedAt": "2026-12-31T18:36:35.766Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -19599,12 +19599,12 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Second'",
                   "outcome": "SUCCESS",
-                  "duration": 575,
+                  "duration": 567,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 399,
+                      "duration": 400,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
@@ -19614,10 +19614,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 57,
+                              "duration": 52,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:15.877Z",
+                              "startedAt": "2026-12-31T18:36:36.634Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -19625,7 +19625,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-2c1a58523e.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-2c1a58523e.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -19633,10 +19633,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 28,
+                              "duration": 25,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:15.966Z",
+                              "startedAt": "2026-12-31T18:36:36.718Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -19644,14 +19644,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-6420492681.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-6420492681.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:15.616Z",
+                          "startedAt": "2026-12-31T18:36:36.375Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -19660,7 +19660,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:15.615Z",
+                      "startedAt": "2026-12-31T18:36:36.373Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -19670,10 +19670,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 87,
+                      "duration": 79,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:16.015Z",
+                      "startedAt": "2026-12-31T18:36:36.775Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -19681,7 +19681,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-330999dec7.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-239fae3675.png",
                           "type": "screenshot"
                         }
                       ]
@@ -19689,10 +19689,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 12,
+                      "duration": 11,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:16.134Z",
+                      "startedAt": "2026-12-31T18:36:36.887Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -19700,14 +19700,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-9d9c8f6f5d.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-174393028d.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:15.613Z",
+                  "startedAt": "2026-12-31T18:36:36.372Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -19716,7 +19716,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:14.992Z",
+              "startedAt": "2026-12-31T18:36:35.751Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -19725,7 +19725,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:14.904Z",
+          "startedAt": "2026-12-31T18:36:35.672Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 81,
@@ -19733,7 +19733,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-a67d4099f2.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-a67d4099f2.png",
               "type": "screenshot"
             }
           ]
@@ -19741,17 +19741,17 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 284,
+          "duration": 317,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 281,
+              "duration": 314,
               "children": [
                 {
                   "name": "Tess deselects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 126,
+                  "duration": 157,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
@@ -19759,7 +19759,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 65,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:16.236Z",
+                      "startedAt": "2026-12-31T18:36:36.988Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -19767,7 +19767,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-2583d30793.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-2583d30793.png",
                           "type": "screenshot"
                         }
                       ]
@@ -19775,10 +19775,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 6,
+                      "duration": 5,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:16.334Z",
+                      "startedAt": "2026-12-31T18:36:37.085Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -19786,14 +19786,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-2583d30793.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-2583d30793.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:16.235Z",
+                  "startedAt": "2026-12-31T18:36:36.986Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -19803,15 +19803,15 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess deselects 'Second'",
                   "outcome": "SUCCESS",
-                  "duration": 128,
+                  "duration": 133,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 59,
+                      "duration": 63,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:16.376Z",
+                      "startedAt": "2026-12-31T18:36:37.156Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -19819,7 +19819,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-4244229477.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-4244229477.png",
                           "type": "screenshot"
                         }
                       ]
@@ -19827,10 +19827,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 5,
+                      "duration": 3,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:16.467Z",
+                      "startedAt": "2026-12-31T18:36:37.253Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -19838,14 +19838,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-4244229477.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-4244229477.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:16.374Z",
+                  "startedAt": "2026-12-31T18:36:37.155Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -19854,7 +19854,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:16.222Z",
+              "startedAt": "2026-12-31T18:36:36.974Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -19863,7 +19863,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:16.219Z",
+          "startedAt": "2026-12-31T18:36:36.971Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 82,
@@ -19871,7 +19871,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-4244229477.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-4244229477.png",
               "type": "screenshot"
             }
           ]
@@ -19879,10 +19879,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions().length does equal 0",
           "outcome": "SUCCESS",
-          "duration": 17,
+          "duration": 16,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:16.541Z",
+          "startedAt": "2026-12-31T18:36:37.325Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 83,
@@ -19890,7 +19890,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-0-does-equal-0-4244229477.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-0-does-equal-0-4244229477.png",
               "type": "screenshot"
             }
           ]
@@ -19898,10 +19898,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does equal \"Select option\"",
           "outcome": "SUCCESS",
-          "duration": 13,
+          "duration": 14,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:16.579Z",
+          "startedAt": "2026-12-31T18:36:37.373Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 84,
@@ -19909,7 +19909,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-4244229477.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-4244229477.png",
               "type": "screenshot"
             }
           ]
@@ -21283,43 +21283,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:14.864Z",
-          "duration": 1793,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:35.633Z",
+          "duration": 1810,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 1284,
+              "duration": 1267,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 1196,
+                  "duration": 1188,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 589,
+                      "duration": 590,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 438,
+                          "duration": 439,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 436,
+                              "duration": 438,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 69,
+                                  "duration": 64,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:15.283Z",
+                                  "startedAt": "2026-12-31T18:36:36.040Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -21327,7 +21327,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-927d38e7f2.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-927d38e7f2.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -21338,7 +21338,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   "duration": 30,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:15.386Z",
+                                  "startedAt": "2026-12-31T18:36:36.136Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -21346,14 +21346,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-33b4b7b25c.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-33b4b7b25c.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:15.011Z",
+                              "startedAt": "2026-12-31T18:36:35.769Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -21362,7 +21362,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:15.009Z",
+                          "startedAt": "2026-12-31T18:36:35.768Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -21372,10 +21372,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 87,
+                          "duration": 78,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:15.449Z",
+                          "startedAt": "2026-12-31T18:36:36.209Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -21383,7 +21383,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-72349b9de9.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-2f384a2fb5.png",
                               "type": "screenshot"
                             }
                           ]
@@ -21391,10 +21391,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 6,
+                          "duration": 5,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:15.569Z",
+                          "startedAt": "2026-12-31T18:36:36.320Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -21402,14 +21402,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-b82df32a69.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-18f287f252.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:15.008Z",
+                      "startedAt": "2026-12-31T18:36:35.766Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -21419,12 +21419,12 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Second'",
                       "outcome": "SUCCESS",
-                      "duration": 575,
+                      "duration": 567,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 399,
+                          "duration": 400,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
@@ -21434,10 +21434,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 57,
+                                  "duration": 52,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:15.877Z",
+                                  "startedAt": "2026-12-31T18:36:36.634Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -21445,7 +21445,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-2c1a58523e.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-input-field-2c1a58523e.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -21453,10 +21453,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 28,
+                                  "duration": 25,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:15.966Z",
+                                  "startedAt": "2026-12-31T18:36:36.718Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -21464,14 +21464,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-6420492681.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-waits-until-available-options-l-6420492681.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:15.616Z",
+                              "startedAt": "2026-12-31T18:36:36.375Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -21480,7 +21480,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:15.615Z",
+                          "startedAt": "2026-12-31T18:36:36.373Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -21490,10 +21490,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 87,
+                          "duration": 79,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:16.015Z",
+                          "startedAt": "2026-12-31T18:36:36.775Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -21501,7 +21501,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-330999dec7.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-the-first-of-page-ele-239fae3675.png",
                               "type": "screenshot"
                             }
                           ]
@@ -21509,10 +21509,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 12,
+                          "duration": 11,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:16.134Z",
+                          "startedAt": "2026-12-31T18:36:36.887Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -21520,14 +21520,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-9d9c8f6f5d.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-174393028d.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:15.613Z",
+                      "startedAt": "2026-12-31T18:36:36.372Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -21536,7 +21536,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:14.992Z",
+                  "startedAt": "2026-12-31T18:36:35.751Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -21545,7 +21545,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:14.904Z",
+              "startedAt": "2026-12-31T18:36:35.672Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 81,
@@ -21553,7 +21553,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-a67d4099f2.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-a67d4099f2.png",
                   "type": "screenshot"
                 }
               ]
@@ -21561,17 +21561,17 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 284,
+              "duration": 317,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 281,
+                  "duration": 314,
                   "children": [
                     {
                       "name": "Tess deselects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 126,
+                      "duration": 157,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
@@ -21579,7 +21579,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "duration": 65,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:16.236Z",
+                          "startedAt": "2026-12-31T18:36:36.988Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -21587,7 +21587,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-2583d30793.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-2583d30793.png",
                               "type": "screenshot"
                             }
                           ]
@@ -21595,10 +21595,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 6,
+                          "duration": 5,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:16.334Z",
+                          "startedAt": "2026-12-31T18:36:37.085Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -21606,14 +21606,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-2583d30793.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-2583d30793.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:16.235Z",
+                      "startedAt": "2026-12-31T18:36:36.986Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -21623,15 +21623,15 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess deselects 'Second'",
                       "outcome": "SUCCESS",
-                      "duration": 128,
+                      "duration": 133,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 59,
+                          "duration": 63,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:16.376Z",
+                          "startedAt": "2026-12-31T18:36:37.156Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -21639,7 +21639,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-4244229477.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-clicks-on-deselect-button-of-th-4244229477.png",
                               "type": "screenshot"
                             }
                           ]
@@ -21647,10 +21647,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 5,
+                          "duration": 3,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:16.467Z",
+                          "startedAt": "2026-12-31T18:36:37.253Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -21658,14 +21658,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-4244229477.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-the-text-of-page-e-4244229477.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:16.374Z",
+                      "startedAt": "2026-12-31T18:36:37.155Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -21674,7 +21674,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:16.222Z",
+                  "startedAt": "2026-12-31T18:36:36.974Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -21683,7 +21683,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:16.219Z",
+              "startedAt": "2026-12-31T18:36:36.971Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 82,
@@ -21691,7 +21691,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-4244229477.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4---story-components-dropdown-dropdown-4244229477.png",
                   "type": "screenshot"
                 }
               ]
@@ -21699,10 +21699,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions().length does equal 0",
               "outcome": "SUCCESS",
-              "duration": 17,
+              "duration": 16,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:16.541Z",
+              "startedAt": "2026-12-31T18:36:37.325Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 83,
@@ -21710,7 +21710,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-0-does-equal-0-4244229477.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that-0-does-equal-0-4244229477.png",
                   "type": "screenshot"
                 }
               ]
@@ -21718,10 +21718,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does equal \"Select option\"",
               "outcome": "SUCCESS",
-              "duration": 13,
+              "duration": 14,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:16.579Z",
+              "startedAt": "2026-12-31T18:36:37.373Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 84,
@@ -21729,7 +21729,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-4244229477.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-chromium-161-0-8219-4-tess-ensures-that---story-components-4244229477.png",
                   "type": "screenshot"
                 }
               ]
@@ -21774,8 +21774,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "goes back to showing the placeholder when all the selected options get deselected",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 1947,
-      "startedAt": "2026-12-31T18:36:25.854Z",
+      "duration": 1882,
+      "startedAt": "2026-12-31T18:36:46.266Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 71
@@ -21814,35 +21814,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 1403,
+          "duration": 1333,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 1254,
+              "duration": 1204,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 633,
+                  "duration": 595,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 466,
+                      "duration": 433,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 464,
+                          "duration": 431,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 94,
+                              "duration": 77,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:26.378Z",
+                              "startedAt": "2026-12-31T18:36:46.755Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -21850,7 +21850,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3736c9565e.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-5823e8dcc6.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -21858,10 +21858,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 36,
+                              "duration": 33,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:26.505Z",
+                              "startedAt": "2026-12-31T18:36:46.854Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -21869,14 +21869,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-a501a76ecd.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-87974e8f0f.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:26.098Z",
+                          "startedAt": "2026-12-31T18:36:46.476Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -21885,7 +21885,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:26.096Z",
+                      "startedAt": "2026-12-31T18:36:46.474Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -21898,7 +21898,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 110,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:26.564Z",
+                      "startedAt": "2026-12-31T18:36:46.908Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -21906,7 +21906,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--79821867dd.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--12f46beaa2.png",
                           "type": "screenshot"
                         }
                       ]
@@ -21914,10 +21914,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 9,
+                      "duration": 8,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:26.697Z",
+                      "startedAt": "2026-12-31T18:36:47.041Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -21925,14 +21925,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-34497624ea.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-ea63027a7e.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:26.094Z",
+                  "startedAt": "2026-12-31T18:36:46.473Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -21942,25 +21942,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Second'",
                   "outcome": "SUCCESS",
-                  "duration": 589,
+                  "duration": 577,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 424,
+                      "duration": 405,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 423,
+                          "duration": 403,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 80,
+                              "duration": 67,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:27.012Z",
+                              "startedAt": "2026-12-31T18:36:47.348Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -21968,7 +21968,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-51b7dcc08e.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -21976,10 +21976,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 33,
+                              "duration": 34,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:27.114Z",
+                              "startedAt": "2026-12-31T18:36:47.437Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -21987,14 +21987,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-373619a547.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-8f273a53f0.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:26.745Z",
+                          "startedAt": "2026-12-31T18:36:47.087Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -22003,7 +22003,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:26.744Z",
+                      "startedAt": "2026-12-31T18:36:47.085Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -22013,10 +22013,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 104,
+                      "duration": 110,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:27.170Z",
+                      "startedAt": "2026-12-31T18:36:47.492Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -22024,7 +22024,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--a26a54df12.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--08a370f5c3.png",
                           "type": "screenshot"
                         }
                       ]
@@ -22032,10 +22032,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 14,
+                      "duration": 15,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:27.297Z",
+                      "startedAt": "2026-12-31T18:36:47.625Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -22043,14 +22043,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-9002f0e87e.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-840b765526.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:26.743Z",
+                  "startedAt": "2026-12-31T18:36:47.084Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -22059,7 +22059,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:26.078Z",
+              "startedAt": "2026-12-31T18:36:46.457Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -22068,7 +22068,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:25.929Z",
+          "startedAt": "2026-12-31T18:36:46.328Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 81,
@@ -22076,7 +22076,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-5260af2e70.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-e80107af83.png",
               "type": "screenshot"
             }
           ]
@@ -22084,25 +22084,25 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 315,
+          "duration": 316,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 313,
+              "duration": 312,
               "children": [
                 {
                   "name": "Tess deselects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 158,
+                  "duration": 153,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 101,
+                      "duration": 100,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:27.370Z",
+                      "startedAt": "2026-12-31T18:36:47.700Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -22110,7 +22110,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-9d3d62b106.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-9d3d62b106.png",
                           "type": "screenshot"
                         }
                       ]
@@ -22118,10 +22118,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 12,
+                      "duration": 11,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:27.494Z",
+                      "startedAt": "2026-12-31T18:36:47.822Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -22129,14 +22129,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-9d3d62b106.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-9d3d62b106.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:27.369Z",
+                  "startedAt": "2026-12-31T18:36:47.699Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -22146,15 +22146,15 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess deselects 'Second'",
                   "outcome": "SUCCESS",
-                  "duration": 126,
+                  "duration": 133,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 77,
+                      "duration": 82,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:27.544Z",
+                      "startedAt": "2026-12-31T18:36:47.867Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -22162,7 +22162,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-0d7c23d80b.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-0d7c23d80b.png",
                           "type": "screenshot"
                         }
                       ]
@@ -22170,10 +22170,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 4,
+                      "duration": 5,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:27.644Z",
+                      "startedAt": "2026-12-31T18:36:47.972Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -22181,14 +22181,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-0d7c23d80b.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-0d7c23d80b.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:27.543Z",
+                  "startedAt": "2026-12-31T18:36:47.865Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -22197,7 +22197,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:27.356Z",
+              "startedAt": "2026-12-31T18:36:47.686Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -22206,7 +22206,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:27.354Z",
+          "startedAt": "2026-12-31T18:36:47.682Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 82,
@@ -22214,7 +22214,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-0d7c23d80b.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-0d7c23d80b.png",
               "type": "screenshot"
             }
           ]
@@ -22222,10 +22222,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions().length does equal 0",
           "outcome": "SUCCESS",
-          "duration": 19,
+          "duration": 42,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:27.698Z",
+          "startedAt": "2026-12-31T18:36:48.036Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 83,
@@ -22233,7 +22233,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-0-does-equal-0-0d7c23d80b.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-0-does-equal-0-0d7c23d80b.png",
               "type": "screenshot"
             }
           ]
@@ -22241,10 +22241,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does equal \"Select option\"",
           "outcome": "SUCCESS",
-          "duration": 19,
+          "duration": 5,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:27.737Z",
+          "startedAt": "2026-12-31T18:36:48.098Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 84,
@@ -22252,7 +22252,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-0d7c23d80b.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-0d7c23d80b.png",
               "type": "screenshot"
             }
           ]
@@ -23626,43 +23626,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:25.854Z",
-          "duration": 1947,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:36:46.266Z",
+          "duration": 1882,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 1403,
+              "duration": 1333,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 1254,
+                  "duration": 1204,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 633,
+                      "duration": 595,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 466,
+                          "duration": 433,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 464,
+                              "duration": 431,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 94,
+                                  "duration": 77,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:26.378Z",
+                                  "startedAt": "2026-12-31T18:36:46.755Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -23670,7 +23670,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-3736c9565e.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-5823e8dcc6.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -23678,10 +23678,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 36,
+                                  "duration": 33,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:26.505Z",
+                                  "startedAt": "2026-12-31T18:36:46.854Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -23689,14 +23689,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-a501a76ecd.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-87974e8f0f.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:26.098Z",
+                              "startedAt": "2026-12-31T18:36:46.476Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -23705,7 +23705,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:26.096Z",
+                          "startedAt": "2026-12-31T18:36:46.474Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -23718,7 +23718,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "duration": 110,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:26.564Z",
+                          "startedAt": "2026-12-31T18:36:46.908Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -23726,7 +23726,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--79821867dd.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--12f46beaa2.png",
                               "type": "screenshot"
                             }
                           ]
@@ -23734,10 +23734,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 9,
+                          "duration": 8,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:26.697Z",
+                          "startedAt": "2026-12-31T18:36:47.041Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -23745,14 +23745,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-34497624ea.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-ea63027a7e.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:26.094Z",
+                      "startedAt": "2026-12-31T18:36:46.473Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -23762,25 +23762,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Second'",
                       "outcome": "SUCCESS",
-                      "duration": 589,
+                      "duration": 577,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 424,
+                          "duration": 405,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 423,
+                              "duration": 403,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 80,
+                                  "duration": 67,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:27.012Z",
+                                  "startedAt": "2026-12-31T18:36:47.348Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -23788,7 +23788,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-51b7dcc08e.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-input-field-4cfe6a0849.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -23796,10 +23796,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 33,
+                                  "duration": 34,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:27.114Z",
+                                  "startedAt": "2026-12-31T18:36:47.437Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -23807,14 +23807,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-373619a547.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-waits-until-available-options-list-do-8f273a53f0.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:26.745Z",
+                              "startedAt": "2026-12-31T18:36:47.087Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -23823,7 +23823,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:26.744Z",
+                          "startedAt": "2026-12-31T18:36:47.085Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -23833,10 +23833,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 104,
+                          "duration": 110,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:27.170Z",
+                          "startedAt": "2026-12-31T18:36:47.492Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -23844,7 +23844,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--a26a54df12.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-the-first-of-page-elements--08a370f5c3.png",
                               "type": "screenshot"
                             }
                           ]
@@ -23852,10 +23852,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 14,
+                          "duration": 15,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:27.297Z",
+                          "startedAt": "2026-12-31T18:36:47.625Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -23863,14 +23863,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-9002f0e87e.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-840b765526.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:26.743Z",
+                      "startedAt": "2026-12-31T18:36:47.084Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -23879,7 +23879,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:26.078Z",
+                  "startedAt": "2026-12-31T18:36:46.457Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -23888,7 +23888,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:25.929Z",
+              "startedAt": "2026-12-31T18:36:46.328Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 81,
@@ -23896,7 +23896,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-5260af2e70.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-e80107af83.png",
                   "type": "screenshot"
                 }
               ]
@@ -23904,25 +23904,25 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 315,
+              "duration": 316,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 313,
+                  "duration": 312,
                   "children": [
                     {
                       "name": "Tess deselects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 158,
+                      "duration": 153,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 101,
+                          "duration": 100,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:27.370Z",
+                          "startedAt": "2026-12-31T18:36:47.700Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -23930,7 +23930,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-9d3d62b106.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-9d3d62b106.png",
                               "type": "screenshot"
                             }
                           ]
@@ -23938,10 +23938,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 12,
+                          "duration": 11,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:27.494Z",
+                          "startedAt": "2026-12-31T18:36:47.822Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -23949,14 +23949,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-9d3d62b106.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-9d3d62b106.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:27.369Z",
+                      "startedAt": "2026-12-31T18:36:47.699Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -23966,15 +23966,15 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess deselects 'Second'",
                       "outcome": "SUCCESS",
-                      "duration": 126,
+                      "duration": 133,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 77,
+                          "duration": 82,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:27.544Z",
+                          "startedAt": "2026-12-31T18:36:47.867Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -23982,7 +23982,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-0d7c23d80b.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-clicks-on-deselect-button-of-the-firs-0d7c23d80b.png",
                               "type": "screenshot"
                             }
                           ]
@@ -23990,10 +23990,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 4,
+                          "duration": 5,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:27.644Z",
+                          "startedAt": "2026-12-31T18:36:47.972Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -24001,14 +24001,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-0d7c23d80b.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-the-text-of-page-element-0d7c23d80b.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:27.543Z",
+                      "startedAt": "2026-12-31T18:36:47.865Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -24017,7 +24017,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:27.356Z",
+                  "startedAt": "2026-12-31T18:36:47.686Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -24026,7 +24026,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:27.354Z",
+              "startedAt": "2026-12-31T18:36:47.682Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 82,
@@ -24034,7 +24034,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-0d7c23d80b.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1---story-components-dropdown-dropdown-defau-0d7c23d80b.png",
                   "type": "screenshot"
                 }
               ]
@@ -24042,10 +24042,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions().length does equal 0",
               "outcome": "SUCCESS",
-              "duration": 19,
+              "duration": 42,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:27.698Z",
+              "startedAt": "2026-12-31T18:36:48.036Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 83,
@@ -24053,7 +24053,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-0-does-equal-0-0d7c23d80b.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that-0-does-equal-0-0d7c23d80b.png",
                   "type": "screenshot"
                 }
               ]
@@ -24061,10 +24061,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does equal \"Select option\"",
               "outcome": "SUCCESS",
-              "duration": 19,
+              "duration": 5,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:27.737Z",
+              "startedAt": "2026-12-31T18:36:48.098Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 84,
@@ -24072,7 +24072,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-0d7c23d80b.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-firefox-162-0-1-tess-ensures-that---story-components-dropd-0d7c23d80b.png",
                   "type": "screenshot"
                 }
               ]
@@ -24117,8 +24117,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "goes back to showing the placeholder when all the selected options get deselected",
       "category": "Dropdown",
       "outcome": "SUCCESS",
-      "duration": 3464,
-      "startedAt": "2026-12-31T18:36:40.549Z",
+      "duration": 3481,
+      "startedAt": "2026-12-31T18:37:01.825Z",
       "source": {
         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
         "line": 71
@@ -24157,35 +24157,35 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess performs bound QuestionStatement",
           "outcome": "SUCCESS",
-          "duration": 2141,
+          "duration": 2152,
           "children": [
             {
               "name": "Tess iterates over [ 'First', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 2022,
+              "duration": 2043,
               "children": [
                 {
                   "name": "Tess selects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 992,
+                  "duration": 1011,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 646,
+                      "duration": 659,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 644,
+                          "duration": 657,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 87,
+                              "duration": 89,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:41.049Z",
+                              "startedAt": "2026-12-31T18:37:02.304Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -24193,7 +24193,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-dfe406642c.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-dfe406642c.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -24201,10 +24201,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 35,
+                              "duration": 36,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:41.260Z",
+                              "startedAt": "2026-12-31T18:37:02.516Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -24212,14 +24212,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-b822fb3deb.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-03df9c2d2a.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:40.773Z",
+                          "startedAt": "2026-12-31T18:37:02.027Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -24228,7 +24228,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:40.771Z",
+                      "startedAt": "2026-12-31T18:37:02.025Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -24238,10 +24238,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 86,
+                      "duration": 93,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:41.419Z",
+                      "startedAt": "2026-12-31T18:37:02.686Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -24249,7 +24249,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-afe6001458.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-81e228f2e4.png",
                           "type": "screenshot"
                         }
                       ]
@@ -24257,10 +24257,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 12,
+                      "duration": 9,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:41.627Z",
+                      "startedAt": "2026-12-31T18:37:02.904Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -24268,14 +24268,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-96e0a31ffa.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-1814497c44.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:40.769Z",
+                  "startedAt": "2026-12-31T18:37:02.024Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -24285,25 +24285,25 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess selects 'Second'",
                   "outcome": "SUCCESS",
-                  "duration": 991,
+                  "duration": 990,
                   "children": [
                     {
                       "name": "Tess opens the dropdown",
                       "outcome": "SUCCESS",
-                      "duration": 627,
+                      "duration": 615,
                       "children": [
                         {
                           "name": "Tess checks whether available options list does not become visible",
                           "outcome": "SUCCESS",
-                          "duration": 625,
+                          "duration": 613,
                           "children": [
                             {
                               "name": "Tess clicks on input field",
                               "outcome": "SUCCESS",
-                              "duration": 72,
+                              "duration": 74,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:42.045Z",
+                              "startedAt": "2026-12-31T18:37:03.316Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 36,
@@ -24311,7 +24311,7 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
                                   "type": "screenshot"
                                 }
                               ]
@@ -24319,10 +24319,10 @@ window.__SERENITY_REPORT_DATA__ = {
                             {
                               "name": "Tess waits until available options list does become visible",
                               "outcome": "SUCCESS",
-                              "duration": 37,
+                              "duration": 33,
                               "children": [],
                               "type": "Interaction",
-                              "startedAt": "2026-12-31T18:36:42.251Z",
+                              "startedAt": "2026-12-31T18:37:03.514Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -24330,14 +24330,14 @@ window.__SERENITY_REPORT_DATA__ = {
                               },
                               "artifacts": [
                                 {
-                                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-a30a2add6b.png",
+                                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-b55d725914.png",
                                   "type": "screenshot"
                                 }
                               ]
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:41.783Z",
+                          "startedAt": "2026-12-31T18:37:03.057Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -24346,7 +24346,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:41.782Z",
+                      "startedAt": "2026-12-31T18:37:03.055Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 103,
@@ -24356,10 +24356,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 93,
+                      "duration": 87,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:42.410Z",
+                      "startedAt": "2026-12-31T18:37:03.672Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 104,
@@ -24367,7 +24367,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-3ff82b17fc.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-0057ca6f60.png",
                           "type": "screenshot"
                         }
                       ]
@@ -24375,10 +24375,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 14,
+                      "duration": 20,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:42.626Z",
+                      "startedAt": "2026-12-31T18:37:03.893Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -24386,14 +24386,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-f85f71373e.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-a2b5000af1.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:41.780Z",
+                  "startedAt": "2026-12-31T18:37:03.054Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 51,
@@ -24402,7 +24402,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:40.749Z",
+              "startedAt": "2026-12-31T18:37:02.002Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -24411,7 +24411,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:40.630Z",
+          "startedAt": "2026-12-31T18:37:01.893Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 81,
@@ -24419,7 +24419,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---ae68c0e42c.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---743da27205.png",
               "type": "screenshot"
             }
           ]
@@ -24432,20 +24432,20 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess iterates over [ 'First', 'Second' ]",
               "outcome": "SUCCESS",
-              "duration": 700,
+              "duration": 702,
               "children": [
                 {
                   "name": "Tess deselects 'First'",
                   "outcome": "SUCCESS",
-                  "duration": 340,
+                  "duration": 332,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
                       "outcome": "SUCCESS",
-                      "duration": 87,
+                      "duration": 76,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:42.914Z",
+                      "startedAt": "2026-12-31T18:37:04.198Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -24453,7 +24453,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-d2ddb32926.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-d2ddb32926.png",
                           "type": "screenshot"
                         }
                       ]
@@ -24464,7 +24464,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       "duration": 7,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:43.123Z",
+                      "startedAt": "2026-12-31T18:37:04.397Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -24472,14 +24472,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-d2ddb32926.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-d2ddb32926.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:42.912Z",
+                  "startedAt": "2026-12-31T18:37:04.194Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -24489,15 +24489,15 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess deselects 'Second'",
                   "outcome": "SUCCESS",
-                  "duration": 335,
+                  "duration": 344,
                   "children": [
                     {
                       "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 85,
+                      "duration": 84,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:43.266Z",
+                      "startedAt": "2026-12-31T18:37:04.539Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 110,
@@ -24505,7 +24505,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-e8d90f34c5.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-e8d90f34c5.png",
                           "type": "screenshot"
                         }
                       ]
@@ -24513,10 +24513,10 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"Second\"",
                       "outcome": "SUCCESS",
-                      "duration": 4,
+                      "duration": 5,
                       "children": [],
                       "type": "Interaction",
-                      "startedAt": "2026-12-31T18:36:43.474Z",
+                      "startedAt": "2026-12-31T18:37:04.746Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                         "line": 61,
@@ -24524,14 +24524,14 @@ window.__SERENITY_REPORT_DATA__ = {
                       },
                       "artifacts": [
                         {
-                          "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-e8d90f34c5.png",
+                          "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-e8d90f34c5.png",
                           "type": "screenshot"
                         }
                       ]
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:43.264Z",
+                  "startedAt": "2026-12-31T18:37:04.538Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                     "line": 60,
@@ -24540,7 +24540,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-12-31T18:36:42.899Z",
+              "startedAt": "2026-12-31T18:37:04.180Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                 "line": 538,
@@ -24549,7 +24549,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:42.895Z",
+          "startedAt": "2026-12-31T18:37:04.178Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 82,
@@ -24557,7 +24557,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---e8d90f34c5.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---e8d90f34c5.png",
               "type": "screenshot"
             }
           ]
@@ -24565,10 +24565,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions().length does equal 0",
           "outcome": "SUCCESS",
-          "duration": 15,
+          "duration": 16,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:43.728Z",
+          "startedAt": "2026-12-31T18:37:05.021Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 83,
@@ -24576,7 +24576,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-0-does-equal-0-e8d90f34c5.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-0-does-equal-0-e8d90f34c5.png",
               "type": "screenshot"
             }
           ]
@@ -24584,10 +24584,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does equal \"Select option\"",
           "outcome": "SUCCESS",
-          "duration": 4,
+          "duration": 5,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-31T18:36:43.864Z",
+          "startedAt": "2026-12-31T18:37:05.158Z",
           "location": {
             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
             "line": 84,
@@ -24595,7 +24595,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--e8d90f34c5.png",
+              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--e8d90f34c5.png",
               "type": "screenshot"
             }
           ]
@@ -25969,43 +25969,43 @@ window.__SERENITY_REPORT_DATA__ = {
         },
         {
           "outcome": "SUCCESS",
-          "run": "1982",
-          "timestamp": "2026-12-31T18:36:08.231Z",
-          "startedAt": "2026-12-31T18:36:40.549Z",
-          "duration": 3464,
+          "run": "1983",
+          "timestamp": "2026-12-31T18:36:29.006Z",
+          "startedAt": "2026-12-31T18:37:01.825Z",
+          "duration": 3481,
           "activities": [
             {
               "name": "Tess performs bound QuestionStatement",
               "outcome": "SUCCESS",
-              "duration": 2141,
+              "duration": 2152,
               "children": [
                 {
                   "name": "Tess iterates over [ 'First', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 2022,
+                  "duration": 2043,
                   "children": [
                     {
                       "name": "Tess selects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 992,
+                      "duration": 1011,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 646,
+                          "duration": 659,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 644,
+                              "duration": 657,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 87,
+                                  "duration": 89,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:41.049Z",
+                                  "startedAt": "2026-12-31T18:37:02.304Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -26013,7 +26013,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-dfe406642c.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-dfe406642c.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -26021,10 +26021,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 35,
+                                  "duration": 36,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:41.260Z",
+                                  "startedAt": "2026-12-31T18:37:02.516Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -26032,14 +26032,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-b822fb3deb.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-03df9c2d2a.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:40.773Z",
+                              "startedAt": "2026-12-31T18:37:02.027Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -26048,7 +26048,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:40.771Z",
+                          "startedAt": "2026-12-31T18:37:02.025Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -26058,10 +26058,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 86,
+                          "duration": 93,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:41.419Z",
+                          "startedAt": "2026-12-31T18:37:02.686Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -26069,7 +26069,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-afe6001458.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-81e228f2e4.png",
                               "type": "screenshot"
                             }
                           ]
@@ -26077,10 +26077,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 12,
+                          "duration": 9,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:41.627Z",
+                          "startedAt": "2026-12-31T18:37:02.904Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -26088,14 +26088,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-96e0a31ffa.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-1814497c44.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:40.769Z",
+                      "startedAt": "2026-12-31T18:37:02.024Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -26105,25 +26105,25 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess selects 'Second'",
                       "outcome": "SUCCESS",
-                      "duration": 991,
+                      "duration": 990,
                       "children": [
                         {
                           "name": "Tess opens the dropdown",
                           "outcome": "SUCCESS",
-                          "duration": 627,
+                          "duration": 615,
                           "children": [
                             {
                               "name": "Tess checks whether available options list does not become visible",
                               "outcome": "SUCCESS",
-                              "duration": 625,
+                              "duration": 613,
                               "children": [
                                 {
                                   "name": "Tess clicks on input field",
                                   "outcome": "SUCCESS",
-                                  "duration": 72,
+                                  "duration": 74,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:42.045Z",
+                                  "startedAt": "2026-12-31T18:37:03.316Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 36,
@@ -26131,7 +26131,7 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-input-field-d14907099e.png",
                                       "type": "screenshot"
                                     }
                                   ]
@@ -26139,10 +26139,10 @@ window.__SERENITY_REPORT_DATA__ = {
                                 {
                                   "name": "Tess waits until available options list does become visible",
                                   "outcome": "SUCCESS",
-                                  "duration": 37,
+                                  "duration": 33,
                                   "children": [],
                                   "type": "Interaction",
-                                  "startedAt": "2026-12-31T18:36:42.251Z",
+                                  "startedAt": "2026-12-31T18:37:03.514Z",
                                   "location": {
                                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                     "line": 103,
@@ -26150,14 +26150,14 @@ window.__SERENITY_REPORT_DATA__ = {
                                   },
                                   "artifacts": [
                                     {
-                                      "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-a30a2add6b.png",
+                                      "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-waits-until-available-options-list-does-b-b55d725914.png",
                                       "type": "screenshot"
                                     }
                                   ]
                                 }
                               ],
                               "type": "Task",
-                              "startedAt": "2026-12-31T18:36:41.783Z",
+                              "startedAt": "2026-12-31T18:37:03.057Z",
                               "location": {
                                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                                 "line": 103,
@@ -26166,7 +26166,7 @@ window.__SERENITY_REPORT_DATA__ = {
                             }
                           ],
                           "type": "Task",
-                          "startedAt": "2026-12-31T18:36:41.782Z",
+                          "startedAt": "2026-12-31T18:37:03.055Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 103,
@@ -26176,10 +26176,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess clicks on the first of page elements located by css ('.dropdown-available-option') of available options list where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 93,
+                          "duration": 87,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:42.410Z",
+                          "startedAt": "2026-12-31T18:37:03.672Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 104,
@@ -26187,7 +26187,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-3ff82b17fc.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-the-first-of-page-elements-loca-0057ca6f60.png",
                               "type": "screenshot"
                             }
                           ]
@@ -26195,10 +26195,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does contain at least one item that does start with \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 14,
+                          "duration": 20,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:42.626Z",
+                          "startedAt": "2026-12-31T18:37:03.893Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -26206,14 +26206,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-f85f71373e.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-a2b5000af1.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:41.780Z",
+                      "startedAt": "2026-12-31T18:37:03.054Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 51,
@@ -26222,7 +26222,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:40.749Z",
+                  "startedAt": "2026-12-31T18:37:02.002Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -26231,7 +26231,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:40.630Z",
+              "startedAt": "2026-12-31T18:37:01.893Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 81,
@@ -26239,7 +26239,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---ae68c0e42c.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---743da27205.png",
                   "type": "screenshot"
                 }
               ]
@@ -26252,20 +26252,20 @@ window.__SERENITY_REPORT_DATA__ = {
                 {
                   "name": "Tess iterates over [ 'First', 'Second' ]",
                   "outcome": "SUCCESS",
-                  "duration": 700,
+                  "duration": 702,
                   "children": [
                     {
                       "name": "Tess deselects 'First'",
                       "outcome": "SUCCESS",
-                      "duration": 340,
+                      "duration": 332,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"First\"",
                           "outcome": "SUCCESS",
-                          "duration": 87,
+                          "duration": 76,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:42.914Z",
+                          "startedAt": "2026-12-31T18:37:04.198Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -26273,7 +26273,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-d2ddb32926.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-d2ddb32926.png",
                               "type": "screenshot"
                             }
                           ]
@@ -26284,7 +26284,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "duration": 7,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:43.123Z",
+                          "startedAt": "2026-12-31T18:37:04.397Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -26292,14 +26292,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-d2ddb32926.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-d2ddb32926.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:42.912Z",
+                      "startedAt": "2026-12-31T18:37:04.194Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -26309,15 +26309,15 @@ window.__SERENITY_REPORT_DATA__ = {
                     {
                       "name": "Tess deselects 'Second'",
                       "outcome": "SUCCESS",
-                      "duration": 335,
+                      "duration": 344,
                       "children": [
                         {
                           "name": "Tess clicks on deselect button of the first of page elements located by css ('.dropdown-selected-option') of input field where Text does include \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 85,
+                          "duration": 84,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:43.266Z",
+                          "startedAt": "2026-12-31T18:37:04.539Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                             "line": 110,
@@ -26325,7 +26325,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-e8d90f34c5.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-clicks-on-deselect-button-of-the-first-of-e8d90f34c5.png",
                               "type": "screenshot"
                             }
                           ]
@@ -26333,10 +26333,10 @@ window.__SERENITY_REPORT_DATA__ = {
                         {
                           "name": "Tess ensures that the text of page elements located by css ('.dropdown-selected-option') of input field does not contain \"Second\"",
                           "outcome": "SUCCESS",
-                          "duration": 4,
+                          "duration": 5,
                           "children": [],
                           "type": "Interaction",
-                          "startedAt": "2026-12-31T18:36:43.474Z",
+                          "startedAt": "2026-12-31T18:37:04.746Z",
                           "location": {
                             "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/abilities/PerformActivities.ts",
                             "line": 61,
@@ -26344,14 +26344,14 @@ window.__SERENITY_REPORT_DATA__ = {
                           },
                           "artifacts": [
                             {
-                              "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-e8d90f34c5.png",
+                              "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-the-text-of-page-elements-lo-e8d90f34c5.png",
                               "type": "screenshot"
                             }
                           ]
                         }
                       ],
                       "type": "Task",
-                      "startedAt": "2026-12-31T18:36:43.264Z",
+                      "startedAt": "2026-12-31T18:37:04.538Z",
                       "location": {
                         "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.serenity.ts",
                         "line": 60,
@@ -26360,7 +26360,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     }
                   ],
                   "type": "Task",
-                  "startedAt": "2026-12-31T18:36:42.899Z",
+                  "startedAt": "2026-12-31T18:37:04.180Z",
                   "location": {
                     "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/node_modules/@serenity-js/core/src/screenplay/Question.ts",
                     "line": 538,
@@ -26369,7 +26369,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:42.895Z",
+              "startedAt": "2026-12-31T18:37:04.178Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 82,
@@ -26377,7 +26377,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---e8d90f34c5.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2---story-components-dropdown-dropdown-default---e8d90f34c5.png",
                   "type": "screenshot"
                 }
               ]
@@ -26385,10 +26385,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).selectedOptions().length does equal 0",
               "outcome": "SUCCESS",
-              "duration": 15,
+              "duration": 16,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:43.728Z",
+              "startedAt": "2026-12-31T18:37:05.021Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 83,
@@ -26396,7 +26396,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-0-does-equal-0-e8d90f34c5.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that-0-does-equal-0-e8d90f34c5.png",
                   "type": "screenshot"
                 }
               ]
@@ -26404,10 +26404,10 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Tess ensures that <<story components/Dropdown/Dropdown/Default>>.as(Dropdown).placeholder() does equal \"Select option\"",
               "outcome": "SUCCESS",
-              "duration": 4,
+              "duration": 5,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-12-31T18:36:43.864Z",
+              "startedAt": "2026-12-31T18:37:05.158Z",
               "location": {
                 "path": "/__w/serenity-js-playwright-ct-react-template/serenity-js-playwright-ct-react-template/src/components/Dropdown/Dropdown.spec.ts",
                 "line": 84,
@@ -26415,7 +26415,7 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/1982/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--e8d90f34c5.png",
+                  "path": "test-runs/1983/serenity-js-playwright-ct-react-template-1/screenshot-linux-webkit-27-2-tess-ensures-that---story-components-dropdown--e8d90f34c5.png",
                   "type": "screenshot"
                 }
               ]
@@ -26563,8 +26563,8 @@ window.__SERENITY_REPORT_DATA__ = {
       }
     },
     {
-      "timestamp": "2026-12-31T18:36:08.231Z",
-      "duration": 35782,
+      "timestamp": "2026-12-31T18:36:29.006Z",
+      "duration": 36300,
       "outcomes": {
         "passed": 18,
         "failed": 0,
@@ -26573,13 +26573,13 @@ window.__SERENITY_REPORT_DATA__ = {
         "compromised": 0,
         "error": 0
       },
-      "label": "1982",
-      "slowest": 3976,
-      "fastest": 421,
-      "average": 1803,
-      "commit": "cb3ad8ae04ceb22087b609df7aaefa38abdf2362",
+      "label": "1983",
+      "slowest": 3914,
+      "fastest": 395,
+      "average": 1768,
+      "commit": "5b9186eb4e3d22619d3fc7d2a47bf1499a1887bb",
       "branch": "main",
-      "ciJobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template/actions/runs/53018010309",
+      "ciJobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template/actions/runs/53018043349",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template",
       "score": {
         "confidence": 100,
@@ -26710,12 +26710,12 @@ window.__SERENITY_REPORT_DATA__ = {
     ],
     "ci": {
       "provider": "GitHub Actions",
-      "buildNumber": "1982",
+      "buildNumber": "1983",
       "branch": "main",
-      "commit": "cb3ad8ae04ceb22087b609df7aaefa38abdf2362",
-      "commitMessage": "chore(deps): declare tiny-types ^2.2.0 (#569)",
-      "commitAuthor": "Serenity/JS Agent",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template/actions/runs/53018010309",
+      "commit": "5b9186eb4e3d22619d3fc7d2a47bf1499a1887bb",
+      "commitMessage": "chore(deps): update dependency @stylistic/eslint-plugin to v6 (#539)",
+      "commitAuthor": "renovate[bot]",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template/actions/runs/53018043349",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-react-template",
       "triggeredBy": "jan-molak"
